@@ -27,7 +27,9 @@ table and figure from the raw JSONL logs.
 - `REPRODUCIBILITY.md` — file-to-table mapping and regeneration details.
 
 MSLIB and iMOPSE instance files are **not** redistributed here. Download MSLIB v2.2 from
-the UGent MSLIB repository and place it under `data/mslib/v2_2/`; place iMOPSE `.def`
+the [MSLIB release page](https://github.com/MarioVanhoucke/MSLIB-Multi-Skilled-Resource-Constrained-Project-Library/releases)
+(see also the [UGent project-data page](https://www.projectmanagement.ugent.be/research/data))
+and place it under `data/mslib/v2_2/`; place [iMOPSE](http://imopse.ii.pwr.edu.pl/) `.def`
 files under `data/imopse/`. The scripts fail with a clear message if the data directory is
 missing.
 

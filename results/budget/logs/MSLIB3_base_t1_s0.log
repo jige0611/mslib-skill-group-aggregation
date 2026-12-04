@@ -1,0 +1,406 @@
+待处理 400 个算例（BKS 表 32499 条）→ C:\Users\刘振鑫\Desktop\QAQ\msrcpsp-lalns\results\budget\MSLIB3_base_t1_s0.jsonl
+                MSLIB_Set3_1 n= 32 r=  4 FEASI mk=132   1.02s bks 130 (+1.54%)
+              MSLIB_Set3_100 n= 32 r= 17   OPT mk=26   0.51s bks 26 (+0.00%)
+             MSLIB_Set3_1000 n= 32 r= 78 FEASI mk=19   1.01s bks 18 (+5.56%)
+             MSLIB_Set3_1002 n= 32 r= 81 FEASI mk=26   1.02s bks 18 (+44.44%)
+            MSLIB_Set3_10056 n= 32 r= 61   OPT mk=146   0.17s bks 146 (+0.00%)
+            MSLIB_Set3_10082 n= 32 r= 26   OPT mk=158   0.18s bks 158 (+0.00%)
+            MSLIB_Set3_10111 n= 32 r= 15   OPT mk=145   0.08s bks 145 (+0.00%)
+            MSLIB_Set3_10127 n= 32 r= 13   OPT mk=153   0.09s bks 153 (+0.00%)
+             MSLIB_Set3_1014 n= 32 r= 53 FEASI mk=51   1.02s bks 20 (+155.00%)
+            MSLIB_Set3_10143 n= 32 r= 14   OPT mk=149   0.11s bks 149 (+0.00%)
+            MSLIB_Set3_10171 n= 32 r= 14   LB! mk=120   1.01s bks 120 (+0.00%)
+            MSLIB_Set3_10188 n= 32 r= 29   OPT mk=148   0.14s bks 148 (+0.00%)
+            MSLIB_Set3_10225 n= 32 r= 17   OPT mk=162   0.24s bks 162 (+0.00%)
+            MSLIB_Set3_10264 n= 32 r= 24   OPT mk=124   0.38s bks 124 (+0.00%)
+            MSLIB_Set3_10304 n= 32 r= 43   OPT mk=116   0.24s bks 116 (+0.00%)
+            MSLIB_Set3_10322 n= 32 r= 38   OPT mk=171   0.40s bks 171 (+0.00%)
+            MSLIB_Set3_10348 n= 32 r= 67   OPT mk=151   0.31s bks 151 (+0.00%)
+            MSLIB_Set3_10393 n= 32 r= 51   OPT mk=138   0.40s bks 138 (+0.00%)
+            MSLIB_Set3_10444 n= 32 r= 53   OPT mk=145   0.39s bks 145 (+0.00%)
+            MSLIB_Set3_10455 n= 32 r= 88   OPT mk=142   0.51s bks 142 (+0.00%)
+              MSLIB_Set3_105 n= 32 r= 20   LB! mk=47   1.01s bks 47 (+0.00%)
+            MSLIB_Set3_10501 n= 32 r= 65   OPT mk=182   0.34s bks 182 (+0.00%)
+            MSLIB_Set3_10541 n= 32 r= 86   OPT mk=142   0.48s bks 142 (+0.00%)
+            MSLIB_Set3_10587 n= 32 r= 44   OPT mk=140   0.38s bks 140 (+0.00%)
+            MSLIB_Set3_10597 n= 32 r=117   OPT mk=163   0.57s bks 163 (+0.00%)
+            MSLIB_Set3_10653 n= 32 r=142   OPT mk=130   0.59s bks 130 (+0.00%)
+             MSLIB_Set3_1069 n= 32 r= 72   OPT mk=24   0.76s bks 24 (+0.00%)
+            MSLIB_Set3_10696 n= 32 r= 13   OPT mk=175   0.50s bks 175 (+0.00%)
+            MSLIB_Set3_10712 n= 32 r= 12   OPT mk=172   0.18s bks 172 (+0.00%)
+            MSLIB_Set3_10728 n= 32 r= 16   OPT mk=189   0.26s bks 189 (+0.00%)
+            MSLIB_Set3_10744 n= 32 r= 16   OPT mk=162   0.32s bks 162 (+0.00%)
+            MSLIB_Set3_10763 n= 32 r= 37   OPT mk=159   0.29s bks 159 (+0.00%)
+            MSLIB_Set3_10796 n= 32 r= 35   OPT mk=148   0.25s bks 148 (+0.00%)
+            MSLIB_Set3_10850 n= 32 r= 50   OPT mk=170   0.77s bks 170 (+0.00%)
+            MSLIB_Set3_10859 n= 32 r= 31   OPT mk=145   0.42s bks 145 (+0.00%)
+             MSLIB_Set3_1087 n= 32 r= 91 FEASI mk=32   1.02s bks 18 (+77.78%)
+            MSLIB_Set3_10892 n= 32 r= 42   OPT mk=131   0.60s bks 131 (+0.00%)
+            MSLIB_Set3_10945 n= 32 r= 62   OPT mk=161   0.57s bks 161 (+0.00%)
+            MSLIB_Set3_10979 n= 32 r=116   OPT mk=147   0.85s bks 147 (+0.00%)
+             MSLIB_Set3_1102 n= 32 r= 62 FEASI mk=51   0.99s bks 24 (+112.50%)
+            MSLIB_Set3_11042 n= 32 r= 88   OPT mk=166   0.83s bks 166 (+0.00%)
+            MSLIB_Set3_11087 n= 32 r=165 UNKNO mk=None   0.98s
+            MSLIB_Set3_11132 n= 32 r=116   OPT mk=147   0.89s bks 147 (+0.00%)
+            MSLIB_Set3_11143 n= 32 r= 56 UNKNO mk=None   0.89s
+            MSLIB_Set3_11172 n= 32 r=132 UNKNO mk=None   1.03s
+            MSLIB_Set3_11218 n= 32 r= 87 UNKNO mk=None   1.06s
+            MSLIB_Set3_11259 n= 32 r=120 UNKNO mk=None   1.00s
+            MSLIB_Set3_11287 n= 32 r= 12   LB! mk=147   1.02s bks 147 (+0.00%)
+            MSLIB_Set3_11302 n= 32 r= 16 FEASI mk=157   1.01s bks 152 (+3.29%)
+            MSLIB_Set3_11317 n= 32 r= 15   OPT mk=185   0.99s bks 185 (+0.00%)
+            MSLIB_Set3_11333 n= 32 r= 14   LB! mk=158   1.01s bks 158 (+0.00%)
+            MSLIB_Set3_11361 n= 32 r= 20   LB! mk=175   1.01s bks 175 (+0.00%)
+            MSLIB_Set3_11374 n= 32 r= 43   OPT mk=147   0.47s bks 147 (+0.00%)
+            MSLIB_Set3_11400 n= 32 r= 34   OPT mk=145   0.85s bks 145 (+0.00%)
+            MSLIB_Set3_11431 n= 32 r= 47   OPT mk=181   0.85s bks 181 (+0.00%)
+             MSLIB_Set3_1144 n= 32 r= 94   OPT mk=27   0.52s bks 27 (+0.00%)
+            MSLIB_Set3_11476 n= 32 r= 80 FEASI mk=160   1.01s bks 158 (+1.27%)
+            MSLIB_Set3_11515 n= 32 r=104 FEASI mk=125   1.02s bks 123 (+1.63%)
+            MSLIB_Set3_11565 n= 32 r= 84 UNKNO mk=None   1.04s
+            MSLIB_Set3_11598 n= 32 r= 80 UNKNO mk=None   1.02s
+            MSLIB_Set3_11606 n= 32 r=144 UNKNO mk=None   0.93s
+            MSLIB_Set3_11646 n= 32 r=186 UNKNO mk=None   0.93s
+            MSLIB_Set3_11686 n= 32 r=113 UNKNO mk=None   0.95s
+            MSLIB_Set3_11727 n= 32 r=137 UNKNO mk=None   1.04s
+            MSLIB_Set3_11769 n= 32 r=199 UNKNO mk=None   1.07s
+            MSLIB_Set3_11793 n= 32 r= 75 UNKNO mk=None   1.03s
+            MSLIB_Set3_11807 n= 32 r=255 UNKNO mk=None   0.93s
+            MSLIB_Set3_11843 n= 32 r=285 UNKNO mk=None   1.01s
+            MSLIB_Set3_11879 n= 32 r=316 UNKNO mk=None   0.96s
+             MSLIB_Set3_1192 n= 32 r= 13 FEASI mk=136   1.01s bks 136 (+0.00%)
+             MSLIB_Set3_1207 n= 32 r= 12 FEASI mk=118   1.01s bks 105 (+12.38%)
+             MSLIB_Set3_1223 n= 32 r= 16 FEASI mk=100   1.01s bks 95 (+5.26%)
+             MSLIB_Set3_1239 n= 32 r= 14 FEASI mk=135   1.01s bks 130 (+3.85%)
+             MSLIB_Set3_1252 n= 32 r= 26 FEASI mk=98   1.02s bks 51 (+92.16%)
+             MSLIB_Set3_1283 n= 32 r= 23 FEASI mk=138   1.01s bks 127 (+8.66%)
+              MSLIB_Set3_132 n= 32 r= 14 FEASI mk=36   1.01s bks 34 (+5.88%)
+              MSLIB_Set3_133 n= 32 r= 18 FEASI mk=26   1.01s bks 24 (+8.33%)
+             MSLIB_Set3_1348 n= 32 r= 55 FEASI mk=90   1.02s bks 70 (+28.57%)
+             MSLIB_Set3_1395 n= 32 r= 58 FEASI mk=127   1.01s bks 87 (+45.98%)
+             MSLIB_Set3_1446 n= 32 r= 66 FEASI mk=119   1.01s bks 62 (+91.94%)
+             MSLIB_Set3_1461 n= 32 r= 34 FEASI mk=96   1.02s bks 36 (+166.67%)
+             MSLIB_Set3_1487 n= 32 r= 92 UNKNO mk=None   0.97s
+             MSLIB_Set3_1536 n= 32 r= 71 UNKNO mk=None   1.02s
+             MSLIB_Set3_1543 n= 32 r=129 UNKNO mk=None   1.02s
+             MSLIB_Set3_1593 n= 32 r= 99 UNKNO mk=None   0.96s
+             MSLIB_Set3_1643 n= 32 r= 86 UNKNO mk=None   1.03s
+             MSLIB_Set3_1688 n= 32 r=180 UNKNO mk=None   0.89s
+             MSLIB_Set3_1694 n= 32 r= 63 UNKNO mk=None   1.03s
+             MSLIB_Set3_1734 n= 32 r= 93 UNKNO mk=None   1.04s
+             MSLIB_Set3_1777 n= 32 r=213 UNKNO mk=None   0.91s
+             MSLIB_Set3_1783 n= 32 r= 12 FEASI mk=204   1.01s bks 189 (+7.94%)
+             MSLIB_Set3_1799 n= 32 r= 16 FEASI mk=149   1.01s bks 142 (+4.93%)
+             MSLIB_Set3_1814 n= 32 r= 15 FEASI mk=165   1.01s bks 161 (+2.48%)
+             MSLIB_Set3_1828 n= 32 r= 14 FEASI mk=131   1.01s bks 127 (+3.15%)
+             MSLIB_Set3_1840 n= 32 r= 22 UNKNO mk=None   1.02s
+             MSLIB_Set3_1874 n= 32 r= 27 FEASI mk=167   1.02s bks 127 (+31.50%)
+             MSLIB_Set3_1908 n= 32 r= 73 FEASI mk=91   1.03s bks 27 (+237.04%)
+             MSLIB_Set3_1947 n= 32 r= 32 UNKNO mk=None   0.94s
+             MSLIB_Set3_1950 n= 32 r= 53 UNKNO mk=None   1.01s
+               MSLIB_Set3_20 n= 32 r=  4 FEASI mk=107   1.01s bks 102 (+4.90%)
+             MSLIB_Set3_2012 n= 32 r=116 UNKNO mk=None   1.03s
+             MSLIB_Set3_2039 n= 32 r= 80 UNKNO mk=None   1.02s
+             MSLIB_Set3_2064 n= 32 r=121 UNKNO mk=None   1.02s
+             MSLIB_Set3_2113 n= 32 r=108 UNKNO mk=None   0.90s
+             MSLIB_Set3_2156 n= 32 r=157 UNKNO mk=None   1.04s
+             MSLIB_Set3_2201 n= 32 r=111 UNKNO mk=None   0.95s
+             MSLIB_Set3_2234 n= 32 r= 75 UNKNO mk=None   0.95s
+             MSLIB_Set3_2243 n= 32 r=171 UNKNO mk=None   1.07s
+              MSLIB_Set3_226 n= 32 r= 29   OPT mk=26   0.17s bks 26 (+0.00%)
+             MSLIB_Set3_2286 n= 32 r=252 UNKNO mk=None   0.81s
+             MSLIB_Set3_2331 n= 32 r=163 UNKNO mk=None   0.95s
+             MSLIB_Set3_2371 n= 32 r=250 UNKNO mk=None   1.09s
+             MSLIB_Set3_2384 n= 32 r=  8   OPT mk=91   0.97s bks 91 (+0.00%)
+               MSLIB_Set3_24 n= 32 r=  6 FEASI mk=104   1.01s bks 104 (+0.00%)
+             MSLIB_Set3_2415 n= 32 r=  4 FEASI mk=124   1.01s bks 115 (+7.83%)
+             MSLIB_Set3_2431 n= 32 r=  7 FEASI mk=59   1.01s bks 53 (+11.32%)
+             MSLIB_Set3_2453 n= 32 r= 10 FEASI mk=89   1.01s bks 75 (+18.67%)
+             MSLIB_Set3_2464 n= 32 r= 22   OPT mk=39   0.10s bks 39 (+0.00%)
+             MSLIB_Set3_2476 n= 32 r= 16   LB! mk=64   1.01s bks 64 (+0.00%)
+             MSLIB_Set3_2506 n= 32 r= 13   OPT mk=34   0.26s bks 34 (+0.00%)
+             MSLIB_Set3_2517 n= 32 r= 21   OPT mk=45   0.16s bks 45 (+0.00%)
+             MSLIB_Set3_2554 n= 32 r= 32   OPT mk=42   0.11s bks 42 (+0.00%)
+             MSLIB_Set3_2559 n= 32 r= 14 FEASI mk=52   1.02s bks 51 (+1.96%)
+             MSLIB_Set3_2586 n= 32 r= 24   OPT mk=58   0.12s bks 58 (+0.00%)
+              MSLIB_Set3_262 n= 32 r= 33   OPT mk=24   0.59s bks 24 (+0.00%)
+              MSLIB_Set3_265 n= 32 r= 34   OPT mk=25   0.19s bks 25 (+0.00%)
+             MSLIB_Set3_2683 n= 32 r= 19   OPT mk=55   0.15s bks 55 (+0.00%)
+              MSLIB_Set3_271 n= 32 r= 13 FEASI mk=30   1.02s bks 27 (+11.11%)
+             MSLIB_Set3_2713 n= 32 r= 43   OPT mk=48   0.15s bks 48 (+0.00%)
+             MSLIB_Set3_2726 n= 32 r= 37   OPT mk=54   0.15s bks 54 (+0.00%)
+             MSLIB_Set3_2773 n= 32 r= 20   OPT mk=44   0.15s bks 44 (+0.00%)
+             MSLIB_Set3_2788 n= 32 r= 66   OPT mk=49   0.18s bks 49 (+0.00%)
+              MSLIB_Set3_282 n= 32 r= 28   OPT mk=18   0.20s bks 18 (+0.00%)
+             MSLIB_Set3_2855 n= 32 r= 44   OPT mk=53   0.13s bks 53 (+0.00%)
+              MSLIB_Set3_289 n= 32 r= 22 FEASI mk=26   1.01s bks 20 (+30.00%)
+             MSLIB_Set3_2908 n= 32 r= 47   OPT mk=60   0.17s bks 60 (+0.00%)
+             MSLIB_Set3_2958 n= 32 r= 36   OPT mk=41   0.26s bks 41 (+0.00%)
+             MSLIB_Set3_2961 n= 32 r= 53   OPT mk=52   0.22s bks 52 (+0.00%)
+             MSLIB_Set3_2982 n= 32 r= 14 FEASI mk=94   1.02s bks 90 (+4.44%)
+             MSLIB_Set3_2998 n= 32 r= 14   LB! mk=79   1.00s bks 79 (+0.00%)
+             MSLIB_Set3_3012 n= 32 r= 13 FEASI mk=91   1.01s bks 87 (+4.60%)
+             MSLIB_Set3_3028 n= 32 r= 12 FEASI mk=89   1.01s bks 62 (+43.55%)
+             MSLIB_Set3_3060 n= 32 r= 29   OPT mk=46   0.14s bks 46 (+0.00%)
+             MSLIB_Set3_3093 n= 32 r= 35   OPT mk=60   0.28s bks 60 (+0.00%)
+             MSLIB_Set3_3097 n= 32 r= 15 FEASI mk=87   1.02s bks 70 (+24.29%)
+             MSLIB_Set3_3127 n= 32 r= 40 FEASI mk=78   1.02s bks 75 (+4.00%)
+             MSLIB_Set3_3167 n= 32 r= 62 FEASI mk=59   1.03s bks 57 (+3.51%)
+             MSLIB_Set3_3171 n= 32 r= 34 FEASI mk=110   1.01s bks 84 (+30.95%)
+             MSLIB_Set3_3221 n= 32 r= 68 FEASI mk=91   1.01s bks 79 (+15.19%)
+              MSLIB_Set3_325 n= 32 r= 20 FEASI mk=25   1.02s bks 23 (+8.70%)
+             MSLIB_Set3_3269 n= 32 r= 67 FEASI mk=63   1.01s bks 49 (+28.57%)
+             MSLIB_Set3_3321 n= 32 r= 58   OPT mk=43   0.39s bks 43 (+0.00%)
+             MSLIB_Set3_3379 n= 32 r= 92   OPT mk=59   0.44s bks 59 (+0.00%)
+             MSLIB_Set3_3388 n= 32 r= 51   OPT mk=49   0.60s bks 49 (+0.00%)
+             MSLIB_Set3_3423 n= 32 r= 37   OPT mk=49   0.46s bks 49 (+0.00%)
+             MSLIB_Set3_3452 n= 32 r= 98   OPT mk=35   0.44s bks 35 (+0.00%)
+             MSLIB_Set3_3460 n= 32 r= 63   OPT mk=50   0.74s bks 50 (+0.00%)
+             MSLIB_Set3_3517 n= 32 r= 88   OPT mk=50   0.75s bks 50 (+0.00%)
+             MSLIB_Set3_3573 n= 32 r= 14 FEASI mk=113   1.02s bks 102 (+10.78%)
+              MSLIB_Set3_358 n= 32 r= 49   OPT mk=26   0.19s bks 26 (+0.00%)
+             MSLIB_Set3_3589 n= 32 r= 14 FEASI mk=110   1.01s bks 108 (+1.85%)
+             MSLIB_Set3_3604 n= 32 r= 13 FEASI mk=141   1.02s bks 131 (+7.63%)
+             MSLIB_Set3_3619 n= 32 r= 12 FEASI mk=142   1.01s bks 102 (+39.22%)
+             MSLIB_Set3_3634 n= 32 r= 36 FEASI mk=67   1.02s bks 39 (+71.79%)
+             MSLIB_Set3_3663 n= 32 r= 29 FEASI mk=136   1.02s bks 121 (+12.40%)
+             MSLIB_Set3_3699 n= 32 r= 35 FEASI mk=84   1.02s bks 63 (+33.33%)
+             MSLIB_Set3_3726 n= 32 r= 56 FEASI mk=117   1.00s bks 88 (+32.95%)
+             MSLIB_Set3_3766 n= 32 r= 48 FEASI mk=127   1.01s bks 90 (+41.11%)
+             MSLIB_Set3_3794 n= 32 r= 87   OPT mk=45   0.52s bks 45 (+0.00%)
+             MSLIB_Set3_3819 n= 32 r= 66 FEASI mk=149   1.02s bks 76 (+96.05%)
+             MSLIB_Set3_3868 n= 32 r=116 FEASI mk=52   1.02s bks 43 (+20.93%)
+              MSLIB_Set3_387 n= 32 r= 39   LB! mk=24   1.02s bks 24 (+0.00%)
+             MSLIB_Set3_3907 n= 32 r= 54 UNKNO mk=None   1.01s
+             MSLIB_Set3_3924 n= 32 r=121   OPT mk=60   0.90s bks 60 (+0.00%)
+             MSLIB_Set3_3978 n= 32 r=162 FEASI mk=59   1.01s bks 58 (+1.72%)
+             MSLIB_Set3_3998 n= 32 r= 57 UNKNO mk=None   0.99s
+             MSLIB_Set3_4027 n= 32 r=154 UNKNO mk=None   0.90s
+             MSLIB_Set3_4073 n= 32 r= 92 UNKNO mk=None   0.95s
+             MSLIB_Set3_4116 n= 32 r=152 UNKNO mk=None   1.03s
+             MSLIB_Set3_4158 n= 32 r=220 UNKNO mk=None   0.94s
+             MSLIB_Set3_4161 n= 32 r= 12 FEASI mk=195   1.01s bks 194 (+0.52%)
+             MSLIB_Set3_4177 n= 32 r= 12   LB! mk=147   1.01s bks 147 (+0.00%)
+             MSLIB_Set3_4193 n= 32 r= 16 FEASI mk=147   1.01s bks 145 (+1.38%)
+             MSLIB_Set3_4208 n= 32 r= 15 FEASI mk=171   1.01s bks 162 (+5.56%)
+             MSLIB_Set3_4227 n= 32 r= 37 FEASI mk=123   1.02s bks 46 (+167.39%)
+             MSLIB_Set3_4229 n= 32 r= 44 FEASI mk=142   1.02s bks 78 (+82.05%)
+             MSLIB_Set3_4260 n= 32 r= 36 FEASI mk=140   1.01s bks 111 (+26.13%)
+             MSLIB_Set3_4300 n= 32 r= 70 FEASI mk=127   1.02s bks 64 (+98.44%)
+             MSLIB_Set3_4343 n= 32 r= 59 FEASI mk=136   1.01s bks 72 (+88.89%)
+             MSLIB_Set3_4402 n= 32 r= 91 UNKNO mk=None   1.04s
+             MSLIB_Set3_4430 n= 32 r= 57 UNKNO mk=None   1.02s
+             MSLIB_Set3_4452 n= 32 r= 90 UNKNO mk=None   1.02s
+             MSLIB_Set3_4495 n= 32 r=155 UNKNO mk=None   0.84s
+              MSLIB_Set3_454 n= 32 r= 33   OPT mk=23   0.40s bks 23 (+0.00%)
+             MSLIB_Set3_4541 n= 32 r=108 UNKNO mk=None   0.90s
+             MSLIB_Set3_4584 n= 32 r=164 UNKNO mk=None   0.97s
+             MSLIB_Set3_4592 n= 32 r= 72 UNKNO mk=None   0.98s
+             MSLIB_Set3_4624 n= 32 r=230 UNKNO mk=None   0.86s
+             MSLIB_Set3_4666 n= 32 r=114 UNKNO mk=None   1.04s
+             MSLIB_Set3_4707 n= 32 r=177 UNKNO mk=None   0.93s
+             MSLIB_Set3_4747 n= 32 r=250 UNKNO mk=None   1.03s
+             MSLIB_Set3_4756 n= 32 r=  6   OPT mk=112   0.88s bks 112 (+0.00%)
+             MSLIB_Set3_4772 n= 32 r=  4   LB! mk=119   1.01s bks 119 (+0.00%)
+             MSLIB_Set3_4788 n= 32 r= 16   OPT mk=92   0.07s bks 92 (+0.00%)
+             MSLIB_Set3_4803 n= 32 r= 14   OPT mk=62   0.08s bks 62 (+0.00%)
+             MSLIB_Set3_4825 n= 32 r=  7   OPT mk=96   0.18s bks 96 (+0.00%)
+             MSLIB_Set3_4847 n= 32 r= 11   OPT mk=73   0.13s bks 73 (+0.00%)
+             MSLIB_Set3_4854 n= 32 r= 17   OPT mk=81   0.06s bks 81 (+0.00%)
+             MSLIB_Set3_4880 n= 32 r= 12   OPT mk=82   0.21s bks 82 (+0.00%)
+             MSLIB_Set3_4896 n= 32 r= 30   OPT mk=102   0.08s bks 102 (+0.00%)
+             MSLIB_Set3_4931 n= 32 r= 29   OPT mk=81   0.06s bks 81 (+0.00%)
+             MSLIB_Set3_4934 n= 32 r= 16   OPT mk=90   0.12s bks 90 (+0.00%)
+             MSLIB_Set3_4963 n= 32 r= 34   OPT mk=95   0.08s bks 95 (+0.00%)
+              MSLIB_Set3_499 n= 32 r= 65   OPT mk=27   0.18s bks 27 (+0.00%)
+             MSLIB_Set3_4997 n= 32 r= 27   OPT mk=83   0.11s bks 83 (+0.00%)
+             MSLIB_Set3_5031 n= 32 r= 23   OPT mk=102   0.09s bks 102 (+0.00%)
+              MSLIB_Set3_507 n= 32 r= 21   OPT mk=22   0.66s bks 22 (+0.00%)
+             MSLIB_Set3_5111 n= 32 r= 59   OPT mk=86   0.12s bks 86 (+0.00%)
+             MSLIB_Set3_5117 n= 32 r= 32   OPT mk=81   0.16s bks 81 (+0.00%)
+             MSLIB_Set3_5172 n= 32 r= 35   OPT mk=98   0.12s bks 98 (+0.00%)
+              MSLIB_Set3_518 n= 32 r= 62   OPT mk=26   0.13s bks 26 (+0.00%)
+               MSLIB_Set3_52 n= 32 r= 16   OPT mk=36   0.11s bks 36 (+0.00%)
+              MSLIB_Set3_523 n= 32 r= 22   OPT mk=24   0.29s bks 24 (+0.00%)
+             MSLIB_Set3_5238 n= 32 r= 65   OPT mk=73   0.15s bks 73 (+0.00%)
+             MSLIB_Set3_5297 n= 32 r= 39   OPT mk=97   0.22s bks 97 (+0.00%)
+             MSLIB_Set3_5298 n= 32 r= 42   OPT mk=92   0.20s bks 92 (+0.00%)
+             MSLIB_Set3_5340 n= 32 r= 45   OPT mk=79   0.14s bks 79 (+0.00%)
+             MSLIB_Set3_5361 n= 32 r= 15 FEASI mk=99   1.01s bks 96 (+3.12%)
+             MSLIB_Set3_5377 n= 32 r= 15   OPT mk=102   0.42s bks 102 (+0.00%)
+             MSLIB_Set3_5393 n= 32 r= 14   OPT mk=106   0.23s bks 106 (+0.00%)
+             MSLIB_Set3_5420 n= 32 r= 12 FEASI mk=123   1.02s bks 114 (+7.89%)
+             MSLIB_Set3_5429 n= 32 r= 23   LB! mk=94   1.01s bks 94 (+0.00%)
+             MSLIB_Set3_5461 n= 32 r= 24   OPT mk=92   0.30s bks 92 (+0.00%)
+             MSLIB_Set3_5496 n= 32 r= 30 FEASI mk=109   1.01s bks 99 (+10.10%)
+              MSLIB_Set3_553 n= 32 r= 61   OPT mk=18   0.16s bks 18 (+0.00%)
+             MSLIB_Set3_5548 n= 32 r= 36   OPT mk=81   0.35s bks 81 (+0.00%)
+              MSLIB_Set3_558 n= 32 r= 74   OPT mk=15   0.16s bks 15 (+0.00%)
+             MSLIB_Set3_5627 n= 32 r= 63   OPT mk=73   0.32s bks 73 (+0.00%)
+             MSLIB_Set3_5639 n= 32 r= 37   OPT mk=83   0.34s bks 83 (+0.00%)
+             MSLIB_Set3_5674 n= 32 r= 52   OPT mk=85   0.43s bks 85 (+0.00%)
+             MSLIB_Set3_5729 n= 32 r= 59   OPT mk=87   0.33s bks 87 (+0.00%)
+             MSLIB_Set3_5755 n= 32 r= 92   OPT mk=76   0.38s bks 76 (+0.00%)
+             MSLIB_Set3_5786 n= 32 r= 61   OPT mk=75   0.42s bks 75 (+0.00%)
+             MSLIB_Set3_5829 n= 32 r=102   OPT mk=84   0.42s bks 84 (+0.00%)
+              MSLIB_Set3_587 n= 32 r= 65   OPT mk=22   0.23s bks 22 (+0.00%)
+             MSLIB_Set3_5893 n= 32 r= 98   OPT mk=86   0.68s bks 86 (+0.00%)
+               MSLIB_Set3_59 n= 32 r= 11 FEASI mk=50   1.01s bks 44 (+13.64%)
+             MSLIB_Set3_5955 n= 32 r= 15 FEASI mk=160   1.01s bks 143 (+11.89%)
+              MSLIB_Set3_597 n= 32 r= 12 FEASI mk=88   1.02s bks 79 (+11.39%)
+             MSLIB_Set3_5983 n= 32 r= 14   LB! mk=137   1.01s bks 137 (+0.00%)
+             MSLIB_Set3_5999 n= 32 r= 17 FEASI mk=137   1.01s bks 110 (+24.55%)
+                MSLIB_Set3_6 n= 32 r=  6 FEASI mk=67   1.01s bks 63 (+6.35%)
+             MSLIB_Set3_6030 n= 32 r= 36   OPT mk=77   0.78s bks 77 (+0.00%)
+             MSLIB_Set3_6063 n= 32 r= 51   LB! mk=96   1.01s bks 96 (+0.00%)
+             MSLIB_Set3_6072 n= 32 r= 31 FEASI mk=79   1.02s bks 73 (+8.22%)
+              MSLIB_Set3_609 n= 32 r= 15 FEASI mk=94   1.01s bks 88 (+6.82%)
+             MSLIB_Set3_6116 n= 32 r= 70   OPT mk=77   0.71s bks 77 (+0.00%)
+             MSLIB_Set3_6154 n= 32 r= 79 FEASI mk=92   1.01s bks 86 (+6.98%)
+             MSLIB_Set3_6171 n= 32 r= 86   OPT mk=87   0.64s bks 87 (+0.00%)
+             MSLIB_Set3_6216 n= 32 r= 54   OPT mk=75   0.99s bks 75 (+0.00%)
+              MSLIB_Set3_623 n= 32 r= 14 FEASI mk=96   1.01s bks 87 (+10.34%)
+             MSLIB_Set3_6254 n= 32 r= 88   OPT mk=89   0.75s bks 89 (+0.00%)
+             MSLIB_Set3_6309 n= 32 r= 95   OPT mk=94   0.84s bks 94 (+0.00%)
+             MSLIB_Set3_6320 n= 32 r= 49   OPT mk=97   0.84s bks 97 (+0.00%)
+             MSLIB_Set3_6362 n= 32 r= 99 FEASI mk=90   1.02s bks 67 (+34.33%)
+              MSLIB_Set3_638 n= 32 r= 14 FEASI mk=85   1.02s bks 84 (+1.19%)
+             MSLIB_Set3_6407 n= 32 r=171   OPT mk=75   0.83s bks 75 (+0.00%)
+             MSLIB_Set3_6453 n= 32 r=120 UNKNO mk=None   1.06s
+             MSLIB_Set3_6482 n= 32 r= 79 UNKNO mk=None   1.05s
+             MSLIB_Set3_6496 n= 32 r=215 UNKNO mk=None   1.04s
+              MSLIB_Set3_652 n= 32 r= 16 FEASI mk=71   1.02s bks 62 (+14.52%)
+             MSLIB_Set3_6548 n= 32 r= 15   LB! mk=161   1.01s bks 161 (+0.00%)
+             MSLIB_Set3_6564 n= 32 r= 14   LB! mk=165   1.01s bks 165 (+0.00%)
+             MSLIB_Set3_6580 n= 32 r= 14 FEASI mk=166   1.00s bks 164 (+1.22%)
+             MSLIB_Set3_6597 n= 32 r= 27 FEASI mk=176   1.02s bks 106 (+66.04%)
+              MSLIB_Set3_663 n= 32 r= 27 FEASI mk=59   1.01s bks 43 (+37.21%)
+             MSLIB_Set3_6669 n= 32 r= 49 FEASI mk=156   1.02s bks 106 (+47.17%)
+              MSLIB_Set3_670 n= 32 r= 15 FEASI mk=88   1.01s bks 65 (+35.38%)
+             MSLIB_Set3_6708 n= 32 r= 73 FEASI mk=81   1.01s bks 77 (+5.19%)
+             MSLIB_Set3_6713 n= 32 r= 96   OPT mk=90   0.75s bks 90 (+0.00%)
+              MSLIB_Set3_676 n= 32 r= 22 FEASI mk=68   1.01s bks 57 (+19.30%)
+             MSLIB_Set3_6779 n= 32 r=104 FEASI mk=139   1.02s bks 73 (+90.41%)
+             MSLIB_Set3_6823 n= 32 r= 75 FEASI mk=165   1.01s bks 89 (+85.39%)
+             MSLIB_Set3_6827 n= 32 r= 85 UNKNO mk=None   1.01s
+             MSLIB_Set3_6868 n= 32 r=144 UNKNO mk=None   1.03s
+             MSLIB_Set3_6911 n= 32 r=183 UNKNO mk=None   1.01s
+             MSLIB_Set3_6955 n= 32 r=122 UNKNO mk=None   0.99s
+             MSLIB_Set3_6996 n= 32 r=176 UNKNO mk=None   1.00s
+             MSLIB_Set3_7038 n= 32 r=264 UNKNO mk=None   0.96s
+             MSLIB_Set3_7077 n= 32 r= 76 UNKNO mk=None   0.87s
+              MSLIB_Set3_708 n= 32 r= 18 FEASI mk=56   1.01s bks 42 (+33.33%)
+             MSLIB_Set3_7082 n= 32 r=159 UNKNO mk=None   1.04s
+             MSLIB_Set3_7122 n= 32 r=205 UNKNO mk=None   1.05s
+             MSLIB_Set3_7134 n= 32 r=  6   OPT mk=119   0.09s bks 119 (+0.00%)
+             MSLIB_Set3_7150 n= 32 r=  6   OPT mk=117   0.07s bks 117 (+0.00%)
+             MSLIB_Set3_7166 n= 32 r=  4   OPT mk=149   0.10s bks 149 (+0.00%)
+             MSLIB_Set3_7182 n= 32 r= 15   OPT mk=111   0.05s bks 111 (+0.00%)
+             MSLIB_Set3_7203 n= 32 r=  8   OPT mk=143   0.08s bks 143 (+0.00%)
+             MSLIB_Set3_7225 n= 32 r= 14   OPT mk=130   0.06s bks 130 (+0.00%)
+             MSLIB_Set3_7233 n= 32 r= 19   OPT mk=106   0.06s bks 106 (+0.00%)
+             MSLIB_Set3_7259 n= 32 r= 13   OPT mk=114   0.07s bks 114 (+0.00%)
+             MSLIB_Set3_7279 n= 32 r= 18   OPT mk=115   0.05s bks 115 (+0.00%)
+             MSLIB_Set3_7310 n= 32 r= 20   OPT mk=107   0.09s bks 107 (+0.00%)
+             MSLIB_Set3_7327 n= 32 r= 15   OPT mk=140   0.08s bks 140 (+0.00%)
+             MSLIB_Set3_7341 n= 32 r= 30   OPT mk=81   0.06s bks 81 (+0.00%)
+             MSLIB_Set3_7377 n= 32 r= 37   OPT mk=122   0.10s bks 122 (+0.00%)
+             MSLIB_Set3_7409 n= 32 r= 30   OPT mk=113   0.06s bks 113 (+0.00%)
+             MSLIB_Set3_7446 n= 32 r= 38   OPT mk=111   0.07s bks 111 (+0.00%)
+             MSLIB_Set3_7481 n= 32 r= 41   OPT mk=117   0.10s bks 117 (+0.00%)
+             MSLIB_Set3_7493 n= 32 r= 29   OPT mk=152   0.14s bks 152 (+0.00%)
+             MSLIB_Set3_7543 n= 32 r= 24   OPT mk=126   0.13s bks 126 (+0.00%)
+             MSLIB_Set3_7557 n= 32 r= 54   OPT mk=127   0.10s bks 127 (+0.00%)
+             MSLIB_Set3_7597 n= 32 r= 20   OPT mk=90   0.16s bks 90 (+0.00%)
+               MSLIB_Set3_76 n= 32 r= 12 FEASI mk=48   1.01s bks 45 (+6.67%)
+             MSLIB_Set3_7623 n= 32 r= 44   OPT mk=117   0.17s bks 117 (+0.00%)
+             MSLIB_Set3_7652 n= 32 r= 23   OPT mk=100   0.15s bks 100 (+0.00%)
+              MSLIB_Set3_768 n= 32 r= 42   LB! mk=65   1.02s bks 65 (+0.00%)
+             MSLIB_Set3_7737 n= 32 r= 15   LB! mk=121   1.02s bks 121 (+0.00%)
+             MSLIB_Set3_7752 n= 32 r= 14   OPT mk=139   0.10s bks 139 (+0.00%)
+             MSLIB_Set3_7768 n= 32 r= 14   OPT mk=137   0.50s bks 137 (+0.00%)
+              MSLIB_Set3_778 n= 32 r= 31 FEASI mk=53   1.01s bks 43 (+23.26%)
+             MSLIB_Set3_7796 n= 32 r= 11   OPT mk=134   0.62s bks 134 (+0.00%)
+              MSLIB_Set3_781 n= 32 r= 46 FEASI mk=82   1.01s bks 80 (+2.50%)
+             MSLIB_Set3_7818 n= 32 r= 18   LB! mk=151   1.02s bks 151 (+0.00%)
+             MSLIB_Set3_7851 n= 32 r= 19   OPT mk=112   0.29s bks 112 (+0.00%)
+             MSLIB_Set3_7888 n= 32 r= 20   OPT mk=118   0.16s bks 118 (+0.00%)
+             MSLIB_Set3_7919 n= 32 r= 55   OPT mk=139   0.16s bks 139 (+0.00%)
+              MSLIB_Set3_795 n= 32 r= 30 FEASI mk=72   1.01s bks 52 (+38.46%)
+             MSLIB_Set3_7976 n= 32 r= 41   OPT mk=98   0.22s bks 98 (+0.00%)
+             MSLIB_Set3_8022 n= 32 r= 63   OPT mk=95   0.36s bks 95 (+0.00%)
+             MSLIB_Set3_8071 n= 32 r= 70   OPT mk=121   0.28s bks 121 (+0.00%)
+             MSLIB_Set3_8101 n= 32 r= 35   OPT mk=104   0.27s bks 104 (+0.00%)
+             MSLIB_Set3_8117 n= 32 r=119   OPT mk=98   0.32s bks 98 (+0.00%)
+             MSLIB_Set3_8126 n= 32 r= 61   OPT mk=114   0.38s bks 114 (+0.00%)
+             MSLIB_Set3_8189 n= 32 r=110   OPT mk=119   0.36s bks 119 (+0.00%)
+             MSLIB_Set3_8209 n= 32 r= 45   OPT mk=97   0.48s bks 97 (+0.00%)
+             MSLIB_Set3_8257 n= 32 r=110   OPT mk=122   0.40s bks 122 (+0.00%)
+             MSLIB_Set3_8285 n= 32 r= 80   OPT mk=104   0.60s bks 104 (+0.00%)
+             MSLIB_Set3_8313 n= 32 r=129   OPT mk=126   0.45s bks 126 (+0.00%)
+             MSLIB_Set3_8317 n= 32 r= 12   LB! mk=134   1.01s bks 134 (+0.00%)
+             MSLIB_Set3_8333 n= 32 r= 16 FEASI mk=165   1.01s bks 160 (+3.12%)
+             MSLIB_Set3_8349 n= 32 r= 15 FEASI mk=106   1.01s bks 101 (+4.95%)
+             MSLIB_Set3_8365 n= 32 r= 15   OPT mk=117   0.34s bks 117 (+0.00%)
+             MSLIB_Set3_8380 n= 32 r= 25   OPT mk=109   0.14s bks 109 (+0.00%)
+             MSLIB_Set3_8412 n= 32 r= 22 FEASI mk=163   1.01s bks 150 (+8.67%)
+             MSLIB_Set3_8451 n= 32 r= 38   OPT mk=109   0.38s bks 109 (+0.00%)
+             MSLIB_Set3_8459 n= 32 r= 59   OPT mk=115   0.34s bks 115 (+0.00%)
+             MSLIB_Set3_8506 n= 32 r= 55   OPT mk=101   0.39s bks 101 (+0.00%)
+             MSLIB_Set3_8542 n= 32 r= 75   OPT mk=142   0.52s bks 142 (+0.00%)
+             MSLIB_Set3_8605 n= 32 r= 54   LB! mk=104   1.01s bks 104 (+0.00%)
+             MSLIB_Set3_8615 n= 32 r= 85   OPT mk=130   0.60s bks 130 (+0.00%)
+             MSLIB_Set3_8672 n= 32 r=118   OPT mk=120   0.91s bks 120 (+0.00%)
+             MSLIB_Set3_8682 n= 32 r= 80   OPT mk=102   0.74s bks 102 (+0.00%)
+              MSLIB_Set3_870 n= 32 r= 39 FEASI mk=35   1.01s bks 26 (+34.62%)
+             MSLIB_Set3_8727 n= 32 r=134   OPT mk=116   0.66s bks 116 (+0.00%)
+             MSLIB_Set3_8776 n= 32 r=131   OPT mk=130   0.74s bks 130 (+0.00%)
+             MSLIB_Set3_8788 n= 32 r= 80   OPT mk=120   0.73s bks 120 (+0.00%)
+              MSLIB_Set3_882 n= 32 r= 87 FEASI mk=20   1.01s bks 19 (+5.26%)
+             MSLIB_Set3_8866 n= 32 r=159 UNKNO mk=None   1.01s
+             MSLIB_Set3_8909 n= 32 r=223   OPT mk=93   0.87s bks 93 (+0.00%)
+             MSLIB_Set3_8911 n= 32 r= 12   LB! mk=210   1.00s bks 210 (+0.00%)
+             MSLIB_Set3_8927 n= 32 r= 16   LB! mk=162   1.01s bks 162 (+0.00%)
+             MSLIB_Set3_8943 n= 32 r= 15   LB! mk=164   1.01s bks 164 (+0.00%)
+             MSLIB_Set3_8958 n= 32 r= 14   LB! mk=159   1.01s bks 159 (+0.00%)
+             MSLIB_Set3_8981 n= 32 r= 42   OPT mk=102   0.61s bks 102 (+0.00%)
+             MSLIB_Set3_8995 n= 32 r= 35   LB! mk=138   1.01s bks 138 (+0.00%)
+             MSLIB_Set3_9041 n= 32 r= 40 FEASI mk=127   1.01s bks 116 (+9.48%)
+             MSLIB_Set3_9053 n= 32 r= 69 FEASI mk=116   1.01s bks 110 (+5.45%)
+             MSLIB_Set3_9095 n= 32 r= 57   OPT mk=111   0.91s bks 111 (+0.00%)
+             MSLIB_Set3_9141 n= 32 r=107 UNKNO mk=None   1.03s
+             MSLIB_Set3_9184 n= 32 r= 68 UNKNO mk=None   0.98s
+             MSLIB_Set3_9190 n= 32 r=115 UNKNO mk=None   1.03s
+             MSLIB_Set3_9233 n= 32 r=152 UNKNO mk=None   1.05s
+             MSLIB_Set3_9280 n= 32 r=145 UNKNO mk=None   0.98s
+             MSLIB_Set3_9321 n= 32 r=183 UNKNO mk=None   0.97s
+             MSLIB_Set3_9343 n= 32 r= 72 UNKNO mk=None   1.03s
+              MSLIB_Set3_936 n= 32 r= 91   OPT mk=26   0.51s bks 26 (+0.00%)
+             MSLIB_Set3_9404 n= 32 r=140 UNKNO mk=None   0.93s
+             MSLIB_Set3_9446 n= 32 r=230 UNKNO mk=None   0.87s
+             MSLIB_Set3_9484 n= 32 r=297 UNKNO mk=None   1.08s
+             MSLIB_Set3_9505 n= 32 r=  4   OPT mk=150   0.11s bks 150 (+0.00%)
+             MSLIB_Set3_9521 n= 32 r= 16   OPT mk=156   0.03s bks 156 (+0.00%)
+             MSLIB_Set3_9537 n= 32 r= 14   OPT mk=140   0.05s bks 140 (+0.00%)
+             MSLIB_Set3_9553 n= 32 r= 14   OPT mk=166   0.03s bks 166 (+0.00%)
+             MSLIB_Set3_9569 n= 32 r= 15   OPT mk=156   0.05s bks 156 (+0.00%)
+             MSLIB_Set3_9598 n= 32 r= 11   OPT mk=182   0.06s bks 182 (+0.00%)
+             MSLIB_Set3_9608 n= 32 r= 18   OPT mk=163   0.05s bks 163 (+0.00%)
+             MSLIB_Set3_9631 n= 32 r= 11   OPT mk=156   0.06s bks 156 (+0.00%)
+              MSLIB_Set3_965 n= 32 r= 73   OPT mk=26   0.54s bks 26 (+0.00%)
+             MSLIB_Set3_9654 n= 32 r= 19   OPT mk=153   0.06s bks 153 (+0.00%)
+             MSLIB_Set3_9690 n= 32 r= 16   OPT mk=132   0.06s bks 132 (+0.00%)
+             MSLIB_Set3_9692 n= 32 r= 22   OPT mk=169   0.07s bks 169 (+0.00%)
+             MSLIB_Set3_9726 n= 32 r= 19   OPT mk=123   0.06s bks 123 (+0.00%)
+             MSLIB_Set3_9758 n= 32 r= 30   OPT mk=182   0.14s bks 182 (+0.00%)
+             MSLIB_Set3_9789 n= 32 r= 39   OPT mk=138   0.07s bks 138 (+0.00%)
+             MSLIB_Set3_9831 n= 32 r= 20   OPT mk=135   0.07s bks 135 (+0.00%)
+             MSLIB_Set3_9874 n= 32 r= 44   OPT mk=149   0.14s bks 149 (+0.00%)
+             MSLIB_Set3_9883 n= 32 r= 18   OPT mk=145   0.11s bks 145 (+0.00%)
+             MSLIB_Set3_9939 n= 32 r= 27   OPT mk=180   0.15s bks 180 (+0.00%)
+              MSLIB_Set3_994 n= 32 r= 68 FEASI mk=23   1.02s bks 20 (+15.00%)
+
+完成 400 个，用时 5.4 分钟
+证明最优 219（其中下界闭合 219）  校验失败 0  无可行解 79
+相对 BKS：更优 0  持平 221  更差 100
+已写入 C:\Users\刘振鑫\Desktop\QAQ\msrcpsp-lalns\results\budget\MSLIB3_base_t1_s0.jsonl

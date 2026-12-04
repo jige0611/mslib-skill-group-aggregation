@@ -1,0 +1,94 @@
+# Exact Skill-Group Aggregation for the MS-RCPSP
+
+Reference implementation and reproducibility package for the manuscript
+
+> Zhenxin Liu, *Exact Skill-Group Aggregation for the Multi-Skill Resource-Constrained
+> Project Scheduling Problem: A Compact CP-SAT Model and a Systematic Certification Study
+> on the MSLIB Benchmark*, submitted to *Computers & Industrial Engineering*.
+
+The repository contains the two CP-SAT formulations compared in the paper, the exact
+aggregation and its reconstruction/checking routines, the time-indexed MILP control, the
+independent certificate and best-known-solution audits, the iMOPSE external-validity
+experiment, the same-budget heuristic comparison, and the scripts that regenerate every
+table and figure from the raw JSONL logs.
+
+## What is included
+
+- `src/msrcpsp/mslib.py` — MSLIB parser, resource-indexed and skill-group aggregated
+  CP-SAT models, greedy interval-colouring reconstruction, independent checker.
+- `src/msrcpsp/mslib_hier.py` — level-vector prototype for hierarchical skills.
+- `scripts/mslib_*.py` — scanning, statistics, audits, experiments and table/figure
+  generation.
+- `results/` — the JSONL logs used in the paper, including the 5,000-instance MSLIB4
+  comparison, the 1,919-instance heuristic comparison, certificate audit, BKS audit,
+  iMOPSE and 1/2/4-thread experiments.
+- `paper_mslib/` — LaTeX source, bibliography, compiled manuscript and generated tables
+  and figures.
+- `REPRODUCIBILITY.md` — file-to-table mapping and regeneration details.
+
+MSLIB and iMOPSE instance files are **not** redistributed here. Download MSLIB v2.2 from
+the UGent MSLIB repository and place it under `data/mslib/v2_2/`; place iMOPSE `.def`
+files under `data/imopse/`. The scripts fail with a clear message if the data directory is
+missing.
+
+## Install
+
+Python 3.10 or newer.
+
+```powershell
+python -m pip install -r requirements.txt
+$env:PYTHONPATH = "src"
+```
+
+## Regenerate the paper artifacts
+
+The shipped JSONL files are enough to regenerate every table and figure; the long
+experiments do not need to be re-run.
+
+```powershell
+python scripts/mslib_paper_tables.py --out paper_mslib/generated --dataset-stats
+python scripts/mslib_stats_tests.py
+python scripts/mslib_extra_analysis.py
+python scripts/mslib_industrial_case.py
+python scripts/mslib_model_sizes.py
+python scripts/mslib_cert_audit.py --n 50
+python scripts/mslib_bks_audit.py
+python scripts/mslib_external_imopse.py --summarize
+python scripts/mslib_threads.py --summarize
+python scripts/mslib_heuristic_cmp.py --summarize
+```
+
+To rebuild the manuscript:
+
+```powershell
+cd paper_mslib
+pdflatex main
+pdflatex main
+```
+
+To reproduce the raw runs, use the `--run`/`--shards` options documented at the top of
+each script. The same-budget heuristic experiment takes about 41 minutes on eight
+processes (1,919 instances, 10 s each).
+
+## Protocol notes
+
+- All comparisons use 10 s per instance and two threads unless stated otherwise.
+- Neither CP-SAT formulation receives the published lower bound as a hint; the
+  `lower_bound` flag is disabled in every reported run.
+- The worked example (Set4_2286) is a synthetic MSLIB4 instance and is labelled as such
+  in the paper.
+- Schedules returned by the heuristic are validated with the same independent checker as
+  the CP-SAT schedules.
+- The certificate audit uses HiGHS on `Cmax <= mk-1`; the BKS audit checks BKS against
+  the published lower bound.
+
+## Data and license
+
+Code is released under the MIT license (see `LICENSE`). MSLIB and iMOPSE remain under
+their original terms; please cite the corresponding data papers when using them.
+
+## Citation and archive
+
+`CITATION.cff` and `.zenodo.json` contain the metadata for a GitHub/Zenodo release. A DOI
+is minted by Zenodo when the first release is published; it is deliberately not
+hard-coded here. Until the article is accepted, please cite the manuscript as submitted.

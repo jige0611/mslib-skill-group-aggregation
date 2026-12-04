@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this code or the accompanying certified schedules, please cite the article and this repository."
+type: software
+title: "Exact Skill-Group Aggregation for the Multi-Skill Resource-Constrained Project Scheduling Problem"
+abstract: >-
+  Reference implementation of a skill-group aggregated CP-SAT formulation for the
+  multi-skill resource-constrained project scheduling problem (MS-RCPSP), together with
+  the reconstruction and independent checking routines, the MSLIB scanning driver, the
+  time-indexed MILP control, the certificate audit, and the scripts that regenerate every
+  table and figure of the accompanying manuscript.
+authors:
+  - family-names: "Liu"
+    given-names: "Zhenxin"
+    orcid: "https://orcid.org/0009-0005-0773-647X"
+    affiliation: "Beijing Jiaotong University, Beijing, China"
+version: "1.0.0"
+date-released: "2026-12-05"
+license: MIT
+keywords:
+  - multi-skill resource-constrained project scheduling
+  - MS-RCPSP
+  - constraint programming
+  - CP-SAT
+  - exact resource aggregation
+  - benchmark certification
+  - MSLIB
+  - iMOPSE
+references:
+  - type: article
+    title: "Exact Skill-Group Aggregation for the Multi-Skill Resource-Constrained Project Scheduling Problem: A Compact CP-SAT Model and a Systematic Certification Study on the MSLIB Benchmark"
+    authors:
+      - family-names: "Liu"
+        given-names: "Zhenxin"
+    year: 2026
+    journal: "Computers & Industrial Engineering"
+    status: "submitted"

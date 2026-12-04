@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# benchmark data are downloaded separately
+data/
+models/
+
+# LaTeX build artifacts
+paper_mslib/*.aux
+paper_mslib/*.log
+paper_mslib/*.out
+paper_mslib/*.blg
+paper_mslib/*.synctex.gz
+paper_mslib/*.fls
+paper_mslib/*.fdb_latexmk
+
+# internal submission material is not part of the public archive
+paper_mslib/submission/
+
+# OS
+Thumbs.db
+.DS_Store

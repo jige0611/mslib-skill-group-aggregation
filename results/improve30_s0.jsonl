@@ -1,0 +1,15 @@
+{"inst": "MSLIB_Set4_1228", "n": 32, "r": 16, "s": 4, "ng": 10, "model": "compact", "status": "UNKNOWN", "mk": null, "bound": null, "sec": 60.014, "bks": 89, "lb": 89, "lb_closed": false, "check": null}
+{"inst": "MSLIB_Set4_1242", "n": 32, "r": 22, "s": 4, "ng": 9, "model": "compact", "status": "UNKNOWN", "mk": null, "bound": null, "sec": 60.013, "bks": 51, "lb": 50, "lb_closed": false, "check": null}
+{"inst": "MSLIB_Set4_1507", "n": 32, "r": 33, "s": 4, "ng": 10, "model": "compact", "status": "UNKNOWN", "mk": null, "bound": null, "sec": 60.024, "bks": 40, "lb": 38, "lb_closed": false, "check": null}
+{"inst": "MSLIB_Set4_1893", "n": 32, "r": 60, "s": 4, "ng": 12, "model": "compact", "status": "UNKNOWN", "mk": null, "bound": null, "sec": 60.017, "bks": 45, "lb": 43, "lb_closed": false, "check": null}
+{"inst": "MSLIB_Set4_2756", "n": 32, "r": 22, "s": 4, "ng": 8, "model": "compact", "status": "UNKNOWN", "mk": null, "bound": null, "sec": 60.02, "bks": 75, "lb": 75, "lb_closed": false, "check": null}
+{"inst": "MSLIB_Set4_2767", "n": 32, "r": 26, "s": 4, "ng": 9, "model": "compact", "status": "UNKNOWN", "mk": null, "bound": null, "sec": 60.032, "bks": 68, "lb": 62, "lb_closed": false, "check": null}
+{"inst": "MSLIB_Set4_2772", "n": 32, "r": 25, "s": 4, "ng": 10, "model": "compact", "status": "UNKNOWN", "mk": null, "bound": null, "sec": 60.028, "bks": 76, "lb": 71, "lb_closed": false, "check": null}
+{"inst": "MSLIB_Set4_2781", "n": 32, "r": 32, "s": 4, "ng": 8, "model": "compact", "status": "UNKNOWN", "mk": null, "bound": null, "sec": 60.029, "bks": 58, "lb": 57, "lb_closed": false, "check": null}
+{"inst": "MSLIB_Set4_3019", "n": 32, "r": 32, "s": 4, "ng": 9, "model": "compact", "status": "UNKNOWN", "mk": null, "bound": null, "sec": 60.027, "bks": 49, "lb": 47, "lb_closed": false, "check": null}
+{"inst": "MSLIB_Set4_3042", "n": 32, "r": 42, "s": 4, "ng": 11, "model": "compact", "status": "UNKNOWN", "mk": null, "bound": null, "sec": 60.034, "bks": 48, "lb": 46, "lb_closed": false, "check": null}
+{"inst": "MSLIB_Set4_3047", "n": 32, "r": 41, "s": 4, "ng": 9, "model": "compact", "status": "UNKNOWN", "mk": null, "bound": null, "sec": 60.034, "bks": 36, "lb": 36, "lb_closed": false, "check": null}
+{"inst": "MSLIB_Set4_3478", "n": 32, "r": 76, "s": 4, "ng": 9, "model": "compact", "status": "UNKNOWN", "mk": null, "bound": null, "sec": 60.025, "bks": 75, "lb": 74, "lb_closed": false, "check": null}
+{"inst": "MSLIB_Set4_3565", "n": 32, "r": 56, "s": 4, "ng": 10, "model": "compact", "status": "UNKNOWN", "mk": null, "bound": null, "sec": 60.023, "bks": 31, "lb": 30, "lb_closed": false, "check": null}
+{"inst": "MSLIB_Set4_4755", "n": 32, "r": 19, "s": 4, "ng": 8, "model": "compact", "status": "UNKNOWN", "mk": null, "bound": null, "sec": 60.029, "bks": 87, "lb": 83, "lb_closed": false, "check": null}
+{"inst": "MSLIB_Set4_4762", "n": 32, "r": 26, "s": 4, "ng": 9, "model": "compact", "status": "UNKNOWN", "mk": null, "bound": null, "sec": 60.038, "bks": 63, "lb": 61, "lb_closed": false, "check": null}

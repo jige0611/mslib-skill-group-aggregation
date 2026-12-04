@@ -1,0 +1,181 @@
+{
+  "inst": "MSLIB_Set5_7",
+  "n": 36,
+  "r": 73,
+  "s": 8,
+  "best_found": 254,
+  "n_infeasible_below_254": 0,
+  "all_checks_pass": true,
+  "rows": [
+    {
+      "tag": "compact:default:s0",
+      "model": "compact",
+      "status": "OPTIMAL",
+      "mk": 254,
+      "bound": 254.0,
+      "sec": 0.577,
+      "check": null,
+      "note": ""
+    },
+    {
+      "tag": "compact:no-unit:s0",
+      "model": "compact",
+      "status": "OPTIMAL",
+      "mk": 254,
+      "bound": 254.0,
+      "sec": 0.539,
+      "check": null,
+      "note": ""
+    },
+    {
+      "tag": "compact:no-cut:s0",
+      "model": "compact",
+      "status": "OPTIMAL",
+      "mk": 254,
+      "bound": 254.0,
+      "sec": 0.712,
+      "check": null,
+      "note": ""
+    },
+    {
+      "tag": "compact:neither:s0",
+      "model": "compact",
+      "status": "OPTIMAL",
+      "mk": 254,
+      "bound": 254.0,
+      "sec": 0.667,
+      "check": null,
+      "note": ""
+    },
+    {
+      "tag": "compact:default:s1",
+      "model": "compact",
+      "status": "OPTIMAL",
+      "mk": 254,
+      "bound": 254.0,
+      "sec": 1.489,
+      "check": null,
+      "note": ""
+    },
+    {
+      "tag": "compact:no-unit:s1",
+      "model": "compact",
+      "status": "OPTIMAL",
+      "mk": 254,
+      "bound": 254.0,
+      "sec": 0.526,
+      "check": null,
+      "note": ""
+    },
+    {
+      "tag": "compact:no-cut:s1",
+      "model": "compact",
+      "status": "OPTIMAL",
+      "mk": 254,
+      "bound": 254.0,
+      "sec": 1.407,
+      "check": null,
+      "note": ""
+    },
+    {
+      "tag": "compact:neither:s1",
+      "model": "compact",
+      "status": "OPTIMAL",
+      "mk": 254,
+      "bound": 254.0,
+      "sec": 1.4,
+      "check": null,
+      "note": ""
+    },
+    {
+      "tag": "compact:default:s2",
+      "model": "compact",
+      "status": "OPTIMAL",
+      "mk": 254,
+      "bound": 254.0,
+      "sec": 1.186,
+      "check": null,
+      "note": ""
+    },
+    {
+      "tag": "compact:no-unit:s2",
+      "model": "compact",
+      "status": "OPTIMAL",
+      "mk": 254,
+      "bound": 254.0,
+      "sec": 1.112,
+      "check": null,
+      "note": ""
+    },
+    {
+      "tag": "compact:no-cut:s2",
+      "model": "compact",
+      "status": "OPTIMAL",
+      "mk": 254,
+      "bound": 254.0,
+      "sec": 0.868,
+      "check": null,
+      "note": ""
+    },
+    {
+      "tag": "compact:neither:s2",
+      "model": "compact",
+      "status": "OPTIMAL",
+      "mk": 254,
+      "bound": 254.0,
+      "sec": 0.904,
+      "check": null,
+      "note": ""
+    },
+    {
+      "tag": "base:<254:s0",
+      "model": "base",
+      "status": "UNKNOWN",
+      "mk": null,
+      "bound": null,
+      "sec": 120.011,
+      "check": null,
+      "note": "prior_makespan=254"
+    },
+    {
+      "tag": "base:<254:s1",
+      "model": "base",
+      "status": "UNKNOWN",
+      "mk": null,
+      "bound": null,
+      "sec": 120.059,
+      "check": null,
+      "note": "prior_makespan=254"
+    },
+    {
+      "tag": "base_sym:<254:s0",
+      "model": "base_sym",
+      "status": "UNKNOWN",
+      "mk": null,
+      "bound": null,
+      "sec": 120.01,
+      "check": null,
+      "note": "prior_makespan=254 + prefix symmetry"
+    },
+    {
+      "tag": "milp:<254",
+      "model": "milp",
+      "status": "UNKNOWN",
+      "mk": null,
+      "bound": null,
+      "sec": 121.182,
+      "check": null,
+      "note": "C<=253"
+    },
+    {
+      "tag": "timeindexed:<254",
+      "model": "timeindexed",
+      "status": "UNKNOWN",
+      "mk": null,
+      "bound": null,
+      "sec": 120.23,
+      "check": null,
+      "note": "feasibility, mk<=253"
+    }
+  ]
+}

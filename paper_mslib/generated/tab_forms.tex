@@ -1,0 +1,13 @@
+% static table written by scripts/mslib_model_sizes.py
+\footnotesize
+\setlength{\tabcolsep}{2pt}
+\begin{tabular}{p{3.4cm}p{2.6cm}p{2.4cm}p{4.4cm}p{1.6cm}}
+\toprule
+Formulation & Decision vars & Symmetry & Propagation & Role \\
+\midrule
+Resource-indexed & $y_{ijw},p_{iw}$ & worker perm. & optional intervals, \texttt{NoOverlap} & base \\
+Aggregated (ours) & $z_{ijg},p_{ig},b_{igk}$ & none & \texttt{Cumulative}; unit expansion & this paper \\
+Time-indexed MILP & $x_{it},z_{ijg},p_{ig},y_{igt}$ & worker + time & LP; big-$M$ & control \\
+SAT/PB \cite{vanhoucke2026sat} & activity--start, worker--activity & worker perm. & unit propagation & cited \\
+\bottomrule
+\end{tabular}

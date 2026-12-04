@@ -1,0 +1,1602 @@
+﻿﻿﻿﻿﻿﻿﻿﻿\PassOptionsToPackage{numbers,sort&compress}{natbib}
+\documentclass[preprint,12pt,a4paper]{elsarticle}
+\newif\ifreviewmode
+\ifdefined\REVIEWMODE\reviewmodetrue\fi
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\ifreviewmode
+\usepackage{lineno}
+\linenumbers
+\fi
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+\newtheorem{remark}{Remark}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Z}{\mathbb{Z}}
+
+\input{generated/numbers.tex}
+\input{generated/wilcoxon.tex}
+\IfFileExists{generated/numbers_industrial.tex}{\input{generated/numbers_industrial.tex}}{}
+\IfFileExists{generated/numbers_modelsize.tex}{\input{generated/numbers_modelsize.tex}}{}
+\IfFileExists{generated/numbers_cert.tex}{\input{generated/numbers_cert.tex}}{}
+\IfFileExists{generated/numbers_bks.tex}{\input{generated/numbers_bks.tex}}{}
+\IfFileExists{generated/numbers_imopse.tex}{\input{generated/numbers_imopse.tex}}{}
+\IfFileExists{generated/numbers_threads.tex}{\input{generated/numbers_threads.tex}}{}
+\IfFileExists{generated/numbers_heur.tex}{\input{generated/numbers_heur.tex}}{}
+
+\journal{Computers \& Industrial Engineering}
+
+\begin{document}
+
+% 下列默认值只保证在新实验结果尚未生成时也能编译；生成文件中的定义优先。
+\providecommand{\SymN}{--}\providecommand{\SymBaseCert}{--}\providecommand{\SymSymCert}{--}
+\providecommand{\SymCmpCert}{--}\providecommand{\SymBaseGap}{--}\providecommand{\SymSymGap}{--}
+\providecommand{\SymCmpGap}{--}\providecommand{\MilpRMax}{--}\providecommand{\MilpCert}{--}
+\providecommand{\MilpBaseCert}{--}\providecommand{\MilpCmpCert}{--}\providecommand{\MilpGap}{--}
+\providecommand{\MilpBaseGap}{--}\providecommand{\MilpCmpGap}{--}\providecommand{\MilpSolved}{--}
+\providecommand{\AblBN}{--}
+\providecommand{\AblBFullCertOne}{--}\providecommand{\AblBNeitherCertOne}{--}
+\providecommand{\AblBFullGapOne}{--}\providecommand{\AblBNeitherGapOne}{--}
+\providecommand{\AblBNoCutCertOne}{--}\providecommand{\AblBNoCutGapOne}{--}
+\providecommand{\AblBFullCertTen}{--}\providecommand{\AblBNeitherCertTen}{--}
+\providecommand{\AblBFullGapTen}{--}\providecommand{\AblBNeitherGapTen}{--}
+\providecommand{\AblBFullCertSixty}{--}\providecommand{\AblBNeitherCertSixty}{--}
+\providecommand{\AblBFullGapSixty}{--}\providecommand{\AblBNeitherGapSixty}{--}
+\providecommand{\SeedNSeeds}{--}\providecommand{\SeedCmpCertMean}{--}
+\providecommand{\SeedCmpCertSd}{--}\providecommand{\SeedBaseCertMean}{--}
+\providecommand{\SeedBaseCertSd}{--}\providecommand{\SeedCmpBksMean}{--}
+\providecommand{\SeedBaseBksMean}{--}\providecommand{\SeedDeltaMean}{--}\providecommand{\SeedDeltaSd}{--}
+\providecommand{\MsFiveNMin}{--}\providecommand{\MsFiveNMax}{--}
+\providecommand{\MsFiveRMin}{--}\providecommand{\MsFiveRMax}{--}
+\providecommand{\MsFiveSMin}{--}\providecommand{\MsFiveSMax}{--}
+\providecommand{\MsFiveGMin}{--}\providecommand{\MsFiveGMax}{--}
+\providecommand{\MsFiveCheap}{--}\providecommand{\MsFiveBaseMedSec}{--}
+\providecommand{\MsFiveCmpMedSec}{--}\providecommand{\MsFiveCmpMaxSec}{--}
+\providecommand{\SetFiveSevenN}{--}\providecommand{\SetFiveSevenR}{--}
+\providecommand{\SetFiveSevenG}{--}\providecommand{\SetFiveSevenBks}{--}
+\providecommand{\SetFiveSevenBaseMk}{--}\providecommand{\SetFiveSevenBaseSec}{--}
+\providecommand{\SetFiveSevenCmpMk}{--}\providecommand{\SetFiveSevenCmpSec}{--}
+\providecommand{\SetFiveSevenGain}{--}\providecommand{\ImpN}{--}
+\providecommand{\ImpBetter}{--}\providecommand{\ImpEqual}{--}\providecommand{\ImpUnknown}{--}
+\providecommand{\VerifyCompactRuns}{--}\providecommand{\VerifyCompactOpt}{--}
+\providecommand{\VerifyBaseLowRuns}{--}\providecommand{\VerifyBaseLowUnknown}{--}
+\providecommand{\VerifyMilpStatus}{--}\providecommand{\VerifyMilpSec}{--}
+\providecommand{\VerifyTIStatus}{--}\providecommand{\VerifyTISec}{--}
+% 新增表图的默认值（生成文件缺失时仍可编译）
+\providecommand{\IndN}{--}\providecommand{\IndR}{--}\providecommand{\IndS}{--}
+\providecommand{\IndG}{--}\providecommand{\IndBks}{--}\providecommand{\IndLb}{--}
+\providecommand{\IndMk}{--}\providecommand{\IndSec}{--}\providecommand{\IndUsed}{--}
+\providecommand{\IndUtil}{--}\providecommand{\IndPeak}{--}\providecommand{\IndGmin}{--}
+\providecommand{\IndGmax}{--}\providecommand{\IndSeed}{--}\providecommand{\IndCp}{--}
+\providecommand{\SizeN}{--}\providecommand{\SizeR}{--}\providecommand{\SizeG}{--}
+\providecommand{\SizeBaseVars}{--}\providecommand{\SizeAggVars}{--}\providecommand{\SizeAggUnit}{--}
+\providecommand{\SizeRatio}{--}\providecommand{\SizeMilpVars}{--}\providecommand{\SizeMilpRows}{--}
+\providecommand{\SizeRatioMin}{--}\providecommand{\SizeRatioMax}{--}
+\providecommand{\SizeBaseIntervals}{--}\providecommand{\SizeAggCum}{--}
+\providecommand{\CertAuditN}{--}\providecommand{\CertAuditInfeas}{--}\providecommand{\CertAuditUnknown}{--}
+\providecommand{\CertAuditFeas}{--}\providecommand{\CertAuditNontrivial}{--}\providecommand{\CertAuditResource}{--}
+\providecommand{\CertAuditMedSec}{--}\providecommand{\CertAuditMaxSec}{--}\providecommand{\CertAuditRMax}{--}
+\providecommand{\BksAuditN}{--}\providecommand{\BksAuditWithLb}{--}\providecommand{\BksAuditViol}{--}
+\providecommand{\BksFourAbove}{--}\providecommand{\BksFourAbovePct}{--}\providecommand{\BksFourMax}{--}
+\providecommand{\BksFourN}{--}\providecommand{\BksGapCertN}{--}\providecommand{\BksGapCertMean}{--}
+\providecommand{\BksGapCertMed}{--}\providecommand{\BksGapCertPninety}{--}\providecommand{\BksGapUncN}{--}
+\providecommand{\BksGapUncMean}{--}\providecommand{\BksGapUncMed}{--}\providecommand{\BksGapUncPninety}{--}
+\providecommand{\BksGapCertZero}{--}\providecommand{\BksGapUncZero}{--}\providecommand{\BksGapUncGtFive}{--}
+\providecommand{\ImopseN}{--}\providecommand{\ImopseNGroupsMed}{--}\providecommand{\ImopseCertBase}{--}
+\providecommand{\ImopseCertCmp}{--}\providecommand{\ImopseBetter}{--}\providecommand{\ImopseEqual}{--}
+\providecommand{\ImopseWorse}{--}\providecommand{\ImopseDelta}{--}\providecommand{\ImopseCheckFail}{--}
+\providecommand{\ImopseR}{--}\providecommand{\ImopseNMax}{--}
+\providecommand{\ImopseNcN}{--}\providecommand{\ImopseNcRatio}{--}
+\providecommand{\ImopseNcCertBase}{--}\providecommand{\ImopseNcCertCmp}{--}
+\providecommand{\ImopseNcDelta}{--}\providecommand{\ImopseNcGain}{--}
+\providecommand{\ThrOneN}{--}\providecommand{\ThrOneBaseCert}{--}\providecommand{\ThrOneCmpCert}{--}
+\providecommand{\ThrOneBaseGap}{--}\providecommand{\ThrOneCmpGap}{--}\providecommand{\ThrOneDelta}{--}
+\providecommand{\ThrOneMean}{--}
+\providecommand{\ThrTwoN}{--}\providecommand{\ThrTwoBaseCert}{--}\providecommand{\ThrTwoCmpCert}{--}
+\providecommand{\ThrTwoBaseGap}{--}\providecommand{\ThrTwoCmpGap}{--}\providecommand{\ThrTwoDelta}{--}
+\providecommand{\ThrTwoMean}{--}
+\providecommand{\ThrFourN}{--}\providecommand{\ThrFourBaseCert}{--}\providecommand{\ThrFourCmpCert}{--}
+\providecommand{\ThrFourBaseGap}{--}\providecommand{\ThrFourCmpGap}{--}\providecommand{\ThrFourDelta}{--}
+\providecommand{\ThrFourMean}{--}
+
+\begin{frontmatter}
+
+\title{Exact Skill-Group Aggregation for the Multi-Skill Resource-Constrained Project Scheduling Problem: A Compact CP-SAT Model and a Systematic Certification Study on the MSLIB Benchmark}
+
+\author{Zhenxin Liu\corref{cor1}}
+\ead{liuzhenxin0611@qq.com}
+\ead[url]{https://orcid.org/0009-0005-0773-647X}
+\cortext[cor1]{Corresponding author}
+\address{Beijing Jiaotong University, Beijing, China}
+
+\begin{abstract}
+The multi-skill resource-constrained project scheduling problem (MS-RCPSP) assigns
+workers to activities under precedence and workforce constraints. Most work on
+MSLIB is heuristic and reports gaps to best-known solutions (BKS); how
+much can be certified optimal has rarely been related to instance structure. MSLIB has
+far fewer distinct skill sets than workers (up to 838 share four), so the
+resource-indexed model carries a permutation symmetry. We derive a skill-group
+aggregated formulation in which each activity chooses how many workers it draws from
+each homogeneous group, prove it exact, and reconstruct and independently check
+schedules by greedy interval colouring. A paired study on all 5{,}000 MSLIB4 instances,
+stratified samples of MSLIB1--3 and 19 MSLIB5 instances (10\,s, two threads, five
+extra seeds on 1{,}000 instances) shows that on MSLIB4 the aggregated model improves
+\PairBetterD{} vs.\ \PairWorseD{} instances (makespan change $\PairDeltaD\%$),
+lowers the mean BKS gap from \PairGapBaseD\% to \PairGapCmpD\%, matches the BKS on
+\BksDc\% vs.\ \BksDb\%, and raises the certification rate from \PairProvBbD\% to
+\PairProvBcD\%. Symmetry-breaking and time-indexed MILP controls probe the effect,
+with no contradicting certificates (\EquivViolD{} violations). Whether an instance can be
+certified depends jointly on workforce size and skill-set diversity. A 60\,s search found no shorter
+schedule on the \ImpN{} largest-gap instances, and two one-unit improvements
+exist, so several gaps are within BKS noise; on MSLIB5 the model improves one BKS by
+6.6\% and certifies it. A best-known solution is evidence, not a certificate.
+\end{abstract}
+
+\begin{keyword}
+Multi-skill resource-constrained project scheduling \sep Constraint programming
+\sep CP-SAT \sep Exact resource aggregation \sep Benchmark certification \sep MSLIB
+\end{keyword}
+
+\end{frontmatter}
+
+\section{Introduction}
+
+In the multi-skill resource-constrained project scheduling problem (MS-RCPSP), the
+renewable resources of the classical RCPSP are replaced by a workforce in which each
+worker masters some subset of the skills: an activity \(i\) needs
+\(r_{ij}\) workers mastering skill \(j\) to be present at the same time, a worker
+serves at most one activity at a time, and the project makespan is to be minimised.
+The problem is NP-hard already without skills \cite{blazewicz1983complexity},
+and applications range from software and construction projects to maintenance
+scheduling and railway engineering.
+
+Work on the MS-RCPSP is mostly heuristic. Ant colony optimisation
+\cite{myszkowski2015hantco}, genetic-programming hyper-heuristics \cite{lin2020gphh},
+multi-objective evolutionary algorithms \cite{laszczyk2019ntga2}, and, more recently,
+priority-rule heuristics \cite{vermeire2025priority} are evaluated by the relative gap
+to a set of best-known solutions (BKS). This evaluation practice has two weaknesses.
+First, a gap to BKS mixes two very different quantities: the distance to the true
+optimum, and the distance between the BKS and the optimum. If the BKS is itself a few
+percent above the optimum, then a reported ``improvement'' of the same magnitude is
+indistinguishable from noise. This is not a hypothetical concern: the MSLIB solutions
+were obtained by a genetic algorithm and by a mixed-integer formulation solved with
+CPLEX under a time limit \cite{snauwaert2023mslib}, so a BKS is evidence rather than a
+certificate. Second, most exact work is confined to much smaller instances:
+branch-and-bound \cite{bellenguez2007bb}, constraint programming with nogood learning
+\cite{young2017cp}, logic-based Benders decomposition \cite{juvin2026benders} and
+MaxSAT/pseudo-Boolean encodings \cite{bermeo2026sat} are all evaluated on instance
+families that are far smaller than MSLIB. Exact work at the scale
+of MSLIB has begun to appear only recently: Vanhoucke and Coelho
+\cite{vanhoucke2026sat} encode the problem
+for a SAT solver and tighten lower or upper bounds on a large portion of the benchmark,
+leaving a set of open instances. The question we ask is different in kind: not how far
+the bounds can be pushed on MSLIB---up to 209 activities, up to 838 workers and up to
+14 distinct skill sets---but which instance structures are certifiable at a fixed
+budget, and how much the choice of formulation changes the answer.
+
+The MSLIB library \cite{snauwaert2023mslib}, released together with a classification
+scheme for skill variants and with mathematical formulations
+\cite{snauwaert2022formulations}, makes a systematic study possible: it contains
+32{,}499 categorical instances in five subsets, each with a published BKS and,
+for MSLIB1--4, a published lower bound\footnote{The lower bounds are used as distributed
+with MSLIB v2.2; we do not re-derive them. Section~\ref{sec:bksaudit} verifies that no BKS
+lies below its bound and quantifies the BKS--LB slack.} (the 19 empirical MSLIB5 instances
+have no published bound). Where such a bound exists it turns a heuristic gap into a
+certificate; where it does not, only the solver's own proof can. (The archive holds
+32{,}519 files; the 20 additional MSLIB5 files are hierarchical variants outside this
+study.)
+
+This paper makes three contributions.
+
+\paragraph{(i) An exact aggregated formulation}
+We exploit a structural property that is present in every MSLIB instance: workers are
+highly redundant. MSLIB instances have up
+to 838 workers but only a handful of distinct skill \emph{sets}
+(Table~\ref{tab:datasets}); consequently, workers with the same skill set are
+completely interchangeable, and the resource-indexed model
+\(y_{ijw}\) contains a permutation symmetry of size \(|G_g|!\) per group and per time
+instant. We aggregate the workforce into homogeneous groups, let each activity decide
+only how many workers it takes from each group, and model each group by one
+\texttt{Cumulative} constraint. The aggregated model contains no worker index at all.
+Aggregating redundant resources is a known propagation device in constraint programming
+(Section~\ref{sec:related}); what we add is the exact, reconstructible form of the
+aggregation and its use as a certification model. We prove exactness
+(Theorem~\ref{thm:exact}) and give a greedy interval-colouring
+reconstruction that turns any aggregated solution into a worker-level schedule, plus an
+independent checker that re-verifies every solution reported here.
+
+\paragraph{(ii) A paired certification study}
+We solve all 5{,}000 MSLIB4 instances with both formulations under an identical budget
+(10\,s, 2 threads), and additionally stratified samples of MSLIB1--3 and all 19 MSLIB5
+instances. We report the fraction of instances on which optimality is
+\emph{certified} (either proved by the solver, or matched against the published lower
+bound), the fraction reaching the BKS, and the gap distribution. Because both models
+are solved on the same instances with the same budget, the comparison is paired and we
+can report win/tie/loss counts rather than means alone. We repeat the comparison with
+five additional seeds on a \(1{,}000\)-instance sample, and control it with an explicit
+symmetry break and a time-indexed MILP baseline.
+
+\paragraph{(iii) A diagnosis of what can be certified, and a cautionary result}
+We show that certification is governed by the \emph{interaction} of workforce size and
+skill-set diversity: an abundant workforce is easy even with many skill sets (the
+problem degenerates to a nearly unconstrained scheduling problem), whereas a moderate
+workforce with many skill sets is hard. On the hard end, a dedicated improvement mode
+with a sixfold budget did not improve a single published BKS, and across the main study
+our solver improved \BeatDc{} of \NDc{} MSLIB4 instances, in both cases by a single unit
+and with a proof of optimality. We conclude that the MSLIB4
+BKS are at or extremely close to the optimum, and that small reported improvements over
+them should be read with care. The conclusion stops at the edge of the well-studied
+subset: on MSLIB5 the same solver improves a published BKS by \(6.6\%\) with a proof of
+optimality, so a BKS must be treated as evidence rather than as a certificate.
+
+The remainder of the paper is organised as follows.
+Section~\ref{sec:related} reviews related work, Section~\ref{sec:problem} states the
+problem and the resource-indexed baseline, Section~\ref{sec:aggregation} develops the
+aggregated formulation and its exactness proof, Section~\ref{sec:design} describes the
+experimental design, Section~\ref{sec:results} reports results,
+Section~\ref{sec:discussion} discusses implications and limitations, and
+Section~\ref{sec:conclusion} concludes.
+
+\section{Related work}
+\label{sec:related}
+
+\paragraph{Formulations}
+The classical time-indexed formulation of the RCPSP goes back to
+\cite{pritsker1969}. For the MS-RCPSP, \cite{snauwaert2022formulations} give
+mixed-integer formulations for the categorical variant and for three hierarchical
+variants, and \cite{correia2012flexible} study a formulation with flexible resources
+together with valid inequalities. These formulations all keep an explicit
+worker index, either as a binary ``worker \(w\) serves activity \(i\)'' variable or as
+a worker-activity assignment matrix, and therefore inherit the symmetry of identical
+workers. Our contribution is complementary: we keep the same semantics but remove the
+worker index by aggregating over skill-set equivalence classes, which is what makes the
+model small and propagates strongly in a CP-SAT setting.
+
+\paragraph{Exact algorithms}
+Branch-and-bound for the multi-skill problem is studied in
+\cite{bellenguez2007bb}, and lower bounds based on energetic reasoning over the skill
+pools in \cite{neron2002lower}. These bounds are the basis of the MSLIB lower bounds we
+use for certification. Constraint programming for the MSPSP is studied by
+\cite{young2017cp}, who design models and search strategies for solvers with nogood
+learning and close a large number of previously open instances; \cite{bermeo2026sat}
+compare MaxSAT and pseudo-Boolean encodings and show that implied constraints reduce
+timeouts; and \cite{juvin2026benders} develop a logic-based Benders decomposition for a
+variant with allocation and skill flexibility. These results are obtained on the MSPSP
+InstLib family of small instances---the largest set reported in \cite{bermeo2026sat}
+has 32--62 activities, 9--15 skills and 5--19 resources---whereas MSLIB has up to 209
+activities and 838 workers. The only exact study at MSLIB scale that we are aware of is
+the SAT approach of Vanhoucke and Coelho \cite{vanhoucke2026sat}, who encode the problem for a SAT solver, improve lower and
+upper bounds on a large portion of the benchmark, and leave a number of instances open.
+We ask a complementary question: at a fixed budget, which instance structures are
+certifiable, and how much does the formulation itself change the answer.
+
+\paragraph{Aggregating identical resources}
+Replacing many interchangeable resources by a counting constraint is an established
+idea in constraint programming, and it is already used as a propagation device for this
+problem: part of the strength of the CP models of \cite{young2017cp} comes from relaxing
+the assignment of workers to individual resources and posting cumulative constraints
+over the skill pools, and open-source implementations of the MSPSP (for instance the
+\texttt{rcpsp\_multiskill} module of the \texttt{discrete-optimization} library
+\cite{airbusdo}) expose such a relaxation as a solver option. Formulation-level
+comparisons are also available: \cite{almeida2019frameworks} revisit two mixed-integer
+models, propose two more, and compare their LP bounds theoretically and empirically,
+and \cite{snauwaert2022formulations} extend the comparison to hierarchical skills. All
+of these keep an explicit worker index. Our aggregation differs in two respects. The
+groups are the equivalence classes of workers with \emph{identical skill sets}, not the
+skill pools, so a group is a set of interchangeable agents whose capacity is shared by
+all the skills they master; and we prove that the resulting model is exact
+(Theorem~\ref{thm:exact}) and give a reconstruction that turns any aggregated solution
+into a worker-level schedule. The aggregated model can therefore be used to
+\emph{certify} optimality, not only to strengthen propagation.
+
+\paragraph{Heuristics and their evaluation}
+Hybrid metaheuristics dominate the literature \cite{myszkowski2015hantco,lin2020gphh,laszczyk2019ntga2,vermeire2025priority};
+see \cite{pellerin2020survey,hartmann2022survey} for surveys. Evaluation is nearly
+always ``gap to BKS''. Complementing the SAT bound tightening of
+\cite{vanhoucke2026sat}, we report a certification rate broken down by instance
+structure and a paired comparison of two exact formulations on the same instances,
+which allows the gap figures to be interpreted.
+
+\paragraph{Learning-based neighbourhood search}
+Large neighbourhood search improves an incumbent by repeatedly destroying and repairing
+part of a solution \cite{shaw1998lns,ropke2006alns}, and recent work replaces the
+hand-designed operators with learned policies
+\cite{falkner2022lns,hottung2022neural,hottung2025destroy}; graph-based policies select
+neighbourhoods in routing and in scheduling problems adjacent to the MS-RCPSP
+\cite{johnn2024grlos,liu2025fjsp,zhang2025graph}. These methods are complementary to the
+present study: they are designed to produce good incumbents quickly, and they are still
+evaluated against a BKS, whereas we ask which instances can be certified and how the
+formulation changes that answer. A learned heuristic can warm-start the aggregated
+model, but it cannot replace the certificate.
+
+\paragraph{Cumulative scheduling and CP-SAT}
+Cumulative constraints and their propagation are treated in
+\cite{baptiste2001constraint}, and \cite{schutt2013cumulative} analyses when a
+decomposition of a cumulative constraint into smaller constraints is worthwhile.
+Our unit-expansion trick (Section~\ref{sec:aggregation}) is a decomposition of exactly
+this kind, applied to a cumulative constraint with a variable demand.
+
+\section{Problem statement and the resource-indexed model}
+\label{sec:problem}
+
+\paragraph{Instance}
+An instance consists of \(N\) activities with durations \(\tau_i \in \Z_{\ge 0}\),
+a precedence relation \(E \subseteq \{1..N\}^2\), \(R\) workers, \(S\) skills, a
+skill matrix \(\sigma: \{1..R\} \to 2^{\{1..S\}}\) giving the skills mastered by each
+worker, and integer demands \(r_{ij} \ge 0\): activity \(i\) needs \(r_{ij}\) workers
+mastering skill \(j\) at every instant of its execution. Activities \(1\) and \(N\) are
+dummy source and sink. A schedule assigns a start time \(s_i \ge 0\); it is feasible if
+\(s_k \ge s_i + \tau_i\) for all \((i,k) \in E\), and if for every time \(t\) and skill
+\(j\) there are \(r_{ij}\) workers mastering \(j\) assigned to each activity \(i\)
+running at \(t\), with no worker assigned to two activities at the same time. The
+objective is \(C_{\max} = \max_i (s_i + \tau_i)\). We consider the categorical variant
+(no skill levels), which is the variant for which the MSLIB BKS are defined.
+
+\paragraph{Resource-indexed model (\texttt{base})}
+For each activity \(i\), skill \(j\) and worker \(w \in W_j := \{w : j \in \sigma(w)\}\)
+introduce \(y_{ijw} \in \{0,1\}\), and let \(p_{iw} = \sum_j y_{ijw}\). The model is
+\begin{align}
+& \textstyle\sum_{w \in W_j} y_{ijw} = r_{ij} && \forall i, j \label{eq:demand}\\
+& \textstyle\sum_j y_{ijw} \le 1 && \forall i, w \label{eq:atmostone}\\
+& p_{iw} = \textstyle\sum_j y_{ijw} && \forall i, w \label{eq:link}\\
+& p_{iw} \in \{0,1\} && \forall i, w \label{eq:pbin}\\
+& \textsc{NoOverlap}\bigl(\{[s_i, s_i+\tau_i) : p_{iw} = 1\}\bigr) && \forall w \label{eq:nooverlap}\\
+& s_k \ge s_i + \tau_i && \forall (i,k) \in E \label{eq:prec}\\
+& \textstyle\sum_i \tau_i p_{iw} \le C_{\max} && \forall w \label{eq:energy}\\
+& C_{\max} \ge s_i + \tau_i && \forall i \label{eq:cmax}
+\end{align}
+with optional interval variables for the conditionals in \eqref{eq:nooverlap}. The
+energy cut \eqref{eq:energy} is redundant but strengthens the relaxation by bounding
+the total processing time that can be assigned to each worker.
+
+\section{Skill-group aggregation}
+\label{sec:aggregation}
+
+\subsection{Groups}
+Two workers are \emph{equivalent} if \(\sigma(w) = \sigma(w')\). Let
+\(\mathcal{G} = \{G_1,\dots,G_K\}\) be the partition of the workforce into equivalence
+classes, \(K = |\{\sigma(w) : w \in W\}|\). In MSLIB this is small: the ratio between
+the median workforce size and the median number of classes is
+\(7.0\), \(10.6\), \(7.7\), \(6.2\) and \(4.4\) for MSLIB1--5 respectively
+(Table~\ref{tab:datasets}); at the extreme, the \(838\)-worker MSLIB2 instance has
+only \(4\) distinct skill sets, and no MSLIB2 instance has more than \(14\) (the maximum
+occurs at \(346\) workers).
+
+\subsection{The aggregated model (\texttt{compact})}
+For each activity \(i\), skill \(j\) and group \(g\) with \(j \in \sigma(G_g)\) let
+\(z_{ijg} \in [0, r_{ij}]\) be the number of workers of group \(g\) assigned to skill
+\(j\) of activity \(i\), and let \(p_{ig} = \sum_j z_{ijg}\). The model is
+\begin{align}
+& \textstyle\sum_{g : j \in \sigma(G_g)} z_{ijg} = r_{ij} && \forall i,j \label{eq:zdemand}\\
+& p_{ig} = \textstyle\sum_{j} z_{ijg} && \forall i,g \label{eq:zlink}\\
+& \textsc{Cumulative}\bigl(\{[s_i,s_i+\tau_i)\}, \{p_{ig}\}, |G_g|\bigr) && \forall g \label{eq:cumulative}\\
+& s_k \ge s_i + \tau_i && \forall (i,k) \in E \label{eq:zprec}\\
+& \textstyle\sum_i \tau_i p_{ig} \le |G_g|\, C_{\max} && \forall g \label{eq:zenergy}\\
+& C_{\max} \ge \textstyle\lceil \textstyle\sum_i \tau_i r_{ij} / |W_j| \rceil && \forall j \label{eq:skilllb}
+\end{align}
+together with \eqref{eq:cmax}. Cut \eqref{eq:zenergy} is the group version of
+\eqref{eq:energy}; \eqref{eq:skilllb} is the classical skill-pool workload bound, which
+is valid because the total demand for skill \(j\) must be executed by \(|W_j|\) workers.
+Note that \eqref{eq:skilllb} uses only instance data and never the published lower
+bound: the solver is not given any external bound in the experiments of
+Section~\ref{sec:results}, so a reported optimality proof is genuine.
+
+\subsection{Exactness}
+
+\begin{theorem}[Exactness of the aggregation]
+\label{thm:exact}
+Let \(s\) be a feasible start-time vector of the aggregated model
+\eqref{eq:zdemand}--\eqref{eq:cumulative}. Then there exists a worker-level
+assignment such that \((s, \text{assignment})\) is feasible for the original problem.
+Conversely, every feasible schedule of the original problem induces a feasible
+solution of the aggregated model with the same \(s\). Hence the two formulations have
+the same optimal makespan.
+\end{theorem}
+
+\begin{proof}
+(\(\Leftarrow\)) Given a worker-level feasible schedule, set \(z_{ijg}\) to the number
+of workers of group \(g\) that serve skill \(j\) of activity \(i\). Then
+\eqref{eq:zdemand} holds by feasibility, and at any time the number of workers of
+group \(g\) busy is \(\sum_{i \text{ active}} p_{ig} \le |G_g|\), i.e.\
+\eqref{eq:cumulative} holds.
+
+(\(\Rightarrow\)) Process activities in non-decreasing \(s_i\). When activity \(i\) is
+processed, activity \(i'\) with \(s_{i'} < s_i\) has already taken
+\(p_{i'g} \le |G_g|\) workers of group \(g\) on the interval
+\([s_{i'}, s_{i'}+\tau_{i'})\), and \eqref{eq:cumulative} ensures that the number of
+workers of \(g\) occupied at time \(s_i\) is at most \(|G_g|\); moreover the intervals
+of already-processed activities that intersect \(s_i\) all contain \(s_i\), and a
+worker released at time \(u \le s_i\) can be reused. Since activity \(i\) is itself
+active at \(s_i\), \eqref{eq:cumulative} gives
+\(\sum_{i' \neq i,\; s_{i'} \le s_i < s_{i'}+\tau_{i'}} p_{i'g} \le |G_g| - p_{ig}\),
+so at least \(p_{ig}\) workers of group \(g\) are free at \(s_i\), and we can pick
+\(p_{ig}\) of them. Since all workers
+of a group master the same skills, the multiset of skills
+\(\{j \text{ repeated } z_{ijg} \text{ times}\}\) can be matched arbitrarily to the
+\(p_{ig}\) chosen workers; each worker serves exactly one skill of activity \(i\),
+which is precisely the semantics of the original problem. All chosen workers are free
+during \([s_i, s_i+\tau_i)\) by construction, and precedence is inherited. The
+makespan is unchanged because \(s\) is unchanged.
+\end{proof}
+
+\begin{remark}
+The proof only uses that workers within a group are interchangeable. It does not
+require the demands to be unit, nor any assumption on the durations.
+\end{remark}
+
+\subsection{Reconstruction algorithm and independent checking}
+\label{sec:recon}
+Algorithm~\ref{alg:recon} turns an aggregated solution into a concrete assignment.
+It is a greedy interval colouring: processing activities by start time, the set of
+already-placed intervals that overlap the current one forms a clique, so a free
+worker exists by \eqref{eq:cumulative}. The reconstruction is \(O(N \cdot R)\).
+Every solution reported in this paper is then passed to an \emph{independent} checker
+that re-verifies, from scratch and without access to the model, (a) that each worker
+master the skills assigned to it, (b) that the per-skill counts match the demands
+exactly, (c) precedence, (d) that no worker is double-booked, and (e) that the
+recomputed makespan equals the reported one. Across all experiments of
+Section~\ref{sec:results} the checker reported \BadDc{} failures on \NDc{} MSLIB4
+solutions.
+
+\begin{algorithm}[t]
+\caption{Reconstruction of a worker-level schedule from an aggregated solution}
+\label{alg:recon}
+\begin{algorithmic}[1]
+\Require start times \(s_i\), group usages \(p_{ig}\), skill split \(z_{ijg}\)
+\State \textbf{for} each group \(g\): \(\mathit{free}_g[w] \gets 0\) for all \(w \in G_g\)
+\For{\(i\) in non-decreasing order of \(s_i\)}
+  \For{each group \(g\) with \(p_{ig} > 0\)}
+    \State \(A \gets \{w \in G_g : \mathit{free}_g[w] \le s_i\}\)
+    \State \textbf{if} \(|A| < p_{ig}\) \textbf{then} \textbf{return} infeasible \Comment{cannot happen by Theorem~\ref{thm:exact}}
+    \State \(\mathit{roles} \gets\) multiset with \(z_{ijg}\) copies of \(j\), for all \(j\)
+    \State pair the \(p_{ig}\) earliest-free workers of \(A\) with \(\mathit{roles}\)
+    \State update \(\mathit{free}_g[w] \gets s_i + \tau_i\) for the chosen workers
+  \EndFor
+\EndFor
+\end{algorithmic}
+\end{algorithm}
+
+\subsection{Unit expansion and propagation}
+\label{sec:unit}
+CP-SAT propagates cumulative constraints by reasoning on the energy of the intervals
+\cite{baptiste2001constraint,ortools}. A cumulative constraint with a \emph{variable}
+demand \(p_{ig}\) is weaker than a set of unit-demand intervals, because the propagator
+cannot assume anything about the individual ``copies''. We therefore replace
+\eqref{eq:cumulative} by the following equivalent decomposition. Let
+\(U_{ig} = \min(|G_g|, \sum_j r_{ij})\) and introduce booleans
+\(b_{ig1},\dots,b_{igU_{ig}}\) with the chain \(b_{igk} \Rightarrow b_{ig,k-1}\),
+link them by \(\sum_k b_{igk} = p_{ig}\), and post
+\(\textsc{Cumulative}(\{[s_i,s_i+\tau_i)\}, \{1\}, |G_g|)\) over the unit-demand
+intervals guarded by \(b_{igk}\). The chain makes the decomposition exact.
+
+\begin{proposition}
+\label{prop:unit}
+The unit-expanded model and \eqref{eq:cumulative} have the same set of feasible
+\((s,p)\) projections.
+\end{proposition}
+\begin{proof}
+A solution of the unit-expanded model induces a solution of \eqref{eq:cumulative} by
+setting \(p_{ig} = \sum_k b_{igk}\), and the cumulative constraint on unit intervals
+limits the total simultaneous multiplicity to \(|G_g|\), which is exactly
+\eqref{eq:cumulative}. Conversely, given \(p_{ig}\), set \(b_{igk}=1\) for
+\(k \le p_{ig}\); the chain and the link hold, and the unit intervals overlap at most
+\(p_{ig}\) times at any instant of activity \(i\), so the unit cumulative is satisfied.
+\end{proof}
+
+Whether the decomposition actually pays off is an empirical question
+\cite{schutt2013cumulative}; we evaluate it in Section~\ref{sec:ablation}.
+
+\subsection{Formulation comparison and model size}
+\label{sec:size}
+
+Table~\ref{tab:forms} places the four encodings side by side. The resource-indexed
+CP-SAT model and the SAT/pseudo-Boolean encoding both index the worker, so both carry
+the permutation symmetry of a skill group; the aggregated model is the only one that
+removes the worker index altogether, and the time-indexed MILP removes it from the
+capacity rows but reintroduces the time index, which is why its size grows with the
+horizon.
+
+\begin{table}[t]
+\centering
+\caption{Formulation comparison. ``Symmetry'' refers to the worker permutation inside a
+skill group; ``Propagation'' is the mechanism that does the work at a fixed budget. The
+SAT/PB row summarises the encoding of \cite{vanhoucke2026sat}; it is cited for external
+bounds and is not re-implemented here.}
+\label{tab:forms}
+\input{generated/tab_forms.tex}
+\end{table}
+
+Table~\ref{tab:modelsize} makes the compression concrete on one representative instance
+per subset (for MSLIB4, the worked example of Section~\ref{sec:industrial}). The base
+column counts the worker-indexed booleans and the optional interval variables they
+guard; the aggregated core counts \(z_{ijg}\) and \(p_{ig}\), and the unit column counts
+the optional unit-expansion booleans of Section~\ref{sec:unit}. On the worked
+instance the resource-indexed model has \SizeBaseVars{} decision variables and
+\SizeBaseIntervals{} optional intervals, against \SizeAggVars{} core variables
+(plus \SizeAggUnit{} unit booleans) in the aggregated model, a factor
+\SizeRatio{} on the core; the time-indexed MILP has \SizeMilpVars{} variables and
+\SizeMilpRows{} rows on the same instance. Across the five representatives the
+compression ranges from \SizeRatioMin{} to \SizeRatioMax, and it is largest where the
+workforce is most redundant.
+
+\begin{table}[t]
+\centering
+\caption{Model size on one representative instance per subset (MSLIB4 is the worked
+example \texttt{Set4\_2286}; MSLIB5 is \texttt{Set5\_7}). ``vars'' are decision variables,
+``ivars'' optional interval variables, ``core'' the aggregated \(z,p\) variables,
+``unit'' the unit-expansion booleans; ``ratio'' is base vars over aggregated core vars.
+The MILP columns are the time-indexed model of Section~\ref{sec:baselines}.}
+\label{tab:modelsize}
+\input{generated/tab_modelsize.tex}
+\end{table}
+
+\section{Experimental design}
+\label{sec:design}
+
+\paragraph{Benchmark}
+We use MSLIB v2.2 \cite{snauwaert2023mslib}. Table~\ref{tab:datasets} summarises the
+five subsets and, in the last column, the redundancy that motivates the aggregation:
+across the subsets the median workforce exceeds the median number of distinct skill
+sets by a factor between 4.4 and 10.6 (6.2 on MSLIB4). This is the structural fact that the
+resource-indexed model pays for and the aggregated model does not. MSLIB5 contains the 19 empirical instances for
+which a categorical BKS is published; the 20 extended variants shipped in the same
+archive only carry hierarchical skill levels and are outside the scope of this study.
+
+\begin{table}[t]
+\centering
+\caption{MSLIB v2.2 subsets. \(g\) is the number of distinct skill sets among the
+workers. The last column quantifies the redundancy exploited by the aggregation.
+Instance counts are those of the archive; for MSLIB5 only the \(19\) files with a
+categorical BKS are used in this study, the remaining \(20\) carry hierarchical skill
+levels only and are included here solely for the structural statistics. The MSLIB5
+ranges therefore cover all \(39\) files; the \(19\) categorical instances used here have
+\(13\)--\(95\) activities.}
+\label{tab:datasets}
+\input{generated/tab_datasets.tex}
+\end{table}
+
+\paragraph{Protocol}
+Both formulations are solved with CP-SAT from OR-Tools \cite{ortools} under an
+identical budget of 10\,s wall-clock and 2 search threads, on a 16-core/24-thread
+machine with 15.6\,GB of RAM, with a per-instance solver memory cap of
+600--900\,MB (imposed so that several instances can be solved concurrently), and a
+per-instance random seed of 0. Neither formulation is given the published BKS, the
+published lower bound, or any warm start; in particular the flag that would inject the
+published bound is disabled in all runs of this paper. MSLIB4 is solved completely
+(5{,}000 instances) with both models. For MSLIB1--3, which contain 27{,}480 instances
+with a published BKS in total, we use a stratified sample of up to 100 instances per
+resource bucket (\(r\le16\), \(17\)--\(40\), \(41\)--\(80\), \(>80\)), again with both
+models. All 19 MSLIB5 instances with a categorical BKS are solved. When a shard had to
+be rerun after an out-of-memory failure, we keep the run with the smallest makespan;
+this affected 515 resource-indexed and 678 aggregated MSLIB4 instances. Among the three
+rules we checked (first, last, best) this is the least favourable to the aggregated
+model, so the reported advantage is not an artefact of best-of-\(k\) selection.
+
+\paragraph{Metrics}
+For an instance we say that optimality is \emph{certified} if either (a) CP-SAT
+returned \textsc{Optimal}, or (b) the returned makespan equals the published lower
+bound. Case (b) is a valid certificate because the published bounds are proven bounds
+\cite{neron2002lower}; it is a \emph{post hoc} check and does not feed the solver.
+We report the certification rate, the fraction of instances whose makespan equals the
+BKS, and the gap \((C_{\max} - \mathrm{BKS})/\mathrm{BKS}\) with its mean, median and
+90th percentile. Because the models are paired, we also report win/tie/loss counts and
+the paired mean difference, and we quantify the latter with a two-sided Wilcoxon
+signed-rank test and percentile bootstrap intervals over the paired instances
+(Section~\ref{sec:stats}).
+
+\paragraph{Equivalence audit}
+Exactness gives a stringent check that does not require any external reference: if both
+formulations prove optimality on the same instance, the two proven values must be
+equal. Any disagreement would indicate a bug in one of the models. We report the
+number of such disagreements.
+
+\section{Results}
+\label{sec:results}
+
+\subsection{Main comparison on MSLIB4}
+
+Table~\ref{tab:main} reports the paired comparison on the instances solved by both
+formulations. The aggregated model certifies optimality on more instances, reaches the
+BKS more often, and halves the mean gap.
+
+\begin{table}[t]
+\centering
+\caption{Paired comparison on the intersection of instances solved by both
+formulations under the same 10\,s / 2-thread budget. ``OPT'' is the share of
+instances for which CP-SAT proved optimality; ``$=$LB'' the share whose makespan
+equals the published lower bound (this includes instances that are also OPT; MSLIB5
+has no published lower bound, hence ``n/a'');
+``either'' is their union, i.e.\ the certification rate used in the text. All
+rates are percentages over the paired set; the gap is the mean percentage relative
+to the published BKS. Rows cover MSLIB1--5. Bold marks the numerically better value of
+the two models
+within a subset; significance is tested in Table~\ref{tab:stats}, not by the
+boldface. One of the \(5{,}000\) MSLIB4 instances is excluded because the
+aggregated model returned \textsc{Unknown} within the budget, so the table covers
+\(4{,}999\) pairs.}
+\label{tab:main}
+\input{generated/tab_main.tex}
+\end{table}
+
+On MSLIB4 (\PairND{} paired instances) the aggregated model is better on
+\PairBetterD{}, ties on \PairEqualD{} and is worse on \PairWorseD{} instances; the
+paired mean change in makespan is \(\PairDeltaD\%\) (median \(\PairDeltaMedD\%\)).
+The mean gap to BKS drops from \(\PairGapBaseD\%\) to \(\PairGapCmpD\%\), and the
+fraction of instances reaching the BKS rises from \BksDb\% to \BksDc\%.
+
+The disaggregated certificate columns reveal two different mechanisms. On MSLIB4 the
+resource-indexed model returns \textsc{Optimal} more often than the aggregated one
+(\(22.1\%\) against \(19.7\%\) on the paired set; \OptCntDb{} against \OptCntDc{} over
+all \(5{,}000\) instances), whereas the aggregated model matches the published lower
+bound far more often (\(37.2\%\) against \(22.1\%\); \LbCntDb{} against \LbCntDc{}).
+Its net certification gain therefore comes from the lower-bound channel, not from
+proving more optima itself: the union is \(37.4\%\) against \(22.3\%\). This is
+consistent with the mechanism discussed in Sections~\ref{sec:unit}
+and~\ref{sec:ablation}: the cumulative
+relaxation is weaker than \textsc{NoOverlap}, but it searches a much smaller space and
+returns better incumbents.
+
+Figure~\ref{fig:delta} shows the distribution behind that mean rather than only its
+average. Roughly one pair in three (\(37\%\)) is an exact tie, which is expected: on
+the many instances that both models close, the aggregate equals the BKS and the
+difference is in runtime, not in makespan. The remaining mass is strongly one-sided.
+The aggregated model finds a shorter makespan on \(53.0\%\) of the pairs and a longer one
+on \(10.3\%\); a quarter improve by \(5\%\) or more, and one pair in ten improves by more
+than \(10\%\), whereas the right tail is short and rarely exceeds a few per cent.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.72\linewidth]{generated/fig_delta.pdf}
+\caption{Distribution of the paired makespan change on the \PairND{} MSLIB4 instances
+solved by both formulations (aggregated minus resource-indexed, in per cent of the
+resource-indexed makespan). The vertical dashed line marks zero and the solid line the
+mean; the \(y\)-axis is logarithmic, so the tie bar is not to scale. Values below
+\(-16\%\) are pooled into the leftmost bin.}
+\label{fig:delta}
+\end{figure}
+
+\subsection{Where the gain comes from: resource scale}
+Table~\ref{tab:paired} breaks the paired differences down by workforce size. The gain
+is not uniform. It is small for the smallest workforces (\(-0.5\%\) at \(r\le16\), where
+the resource-indexed model has little symmetry to waste), peaks in the \(41\)--\(80\)
+bucket (\(-5.51\%\), with the base gap dropping from \(10.5\%\) to \(3.6\%\)), and stays
+large above \(80\) (\(-4.2\%\)): the aggregation pays off as soon as the workforce is
+large enough for symmetry to be expensive, and the \(17\)--\(80\) range is where the
+assignment also matters.
+
+\begin{table}[t]
+\centering
+\caption{Paired differences by workforce size, MSLIB4. ``+'' means the aggregated
+model is worse.}
+\label{tab:paired}
+\input{generated/tab_paired.tex}
+\end{table}
+
+\subsection{Generality across the MSLIB subsets}
+\label{sec:generality}
+
+Table~\ref{tab:main} reports the same comparison on stratified samples of MSLIB1--3
+(\(400\) instances per subset, \(100\) per workforce bucket) and on the \(19\)
+categorical MSLIB5 instances. The ranking of the two formulations is the same on every
+subset: the aggregated model certifies at least as many instances and reaches the BKS
+at least as often. It certifies \PairProvBcA\% of the MSLIB1 sample against \PairProvBbA\%,
+\PairProvBcB\% of MSLIB2 against \PairProvBbB\%, \PairProvBcC\% of MSLIB3 against \PairProvBbC\%,
+and \PairProvBcE\% of MSLIB5 against \PairProvBbE\%. The gain is not equally sharp
+everywhere: on MSLIB1, MSLIB3 and MSLIB5 the aggregated model wins clearly
+(Table~\ref{tab:paired}), whereas on MSLIB2 it wins \PairBetterB{} and loses
+\PairWorseB{} of the \PairNB{} paired instances with a paired mean change of only
+\(\PairDeltaB\%\); we therefore do not claim a consistent advantage on that subset.
+The MSLIB5 row is the sharpest: the \(19\) categorical instances have
+\MsFiveNMin--\MsFiveNMax{} activities, against \(32\) in every MSLIB4 instance, and are
+the only subset in our study on which a published BKS is demonstrably suboptimal
+(Section~\ref{sec:improve}); the archive's \(20\) hierarchical variants, which reach
+\(209\) activities, are outside this study.
+
+Two effects are visible and worth distinguishing. First, on the subsets whose
+instances are mostly closed (the published bound equals the BKS), both formulations
+certify most instances, and the difference between them is a constant factor in
+runtime rather than in solution quality. Table~\ref{tab:scale} makes this precise on the
+nine MSLIB3 instances with \(r\ge 300\): both models prove optimality on all nine and
+both reproduce the BKS, but the aggregated model needs \(0.07\)--\(0.09\)\,s against
+\(1.93\)--\(3.89\)\,s, a median speed-up of \(32\times\). The gain is entirely due to
+model size, since the two models are exact for the same feasible set. Second, on the
+open instances the picture is the one of Section~\ref{sec:results}: a higher
+certification rate and a smaller gap.
+
+\begin{table}[t]
+\centering
+\caption{Model size effect on the large-workforce MSLIB3 instances. Both models prove
+optimality and reproduce the BKS on all nine instances.}
+\label{tab:scale}
+\input{generated/tab_scale.tex}
+\end{table}
+
+\subsection{Statistical significance of the paired differences}
+\label{sec:stats}
+
+Table~\ref{tab:stats} adds inference to the paired comparison. We use a two-sided
+Wilcoxon signed-rank test on the relative makespan differences, with tied instances
+removed as the \texttt{wilcox} zero method prescribes, and percentile bootstrap
+intervals (10{,}000 resamples of the paired instances, seed 2026) for the makespan
+change and for the two rate differences. Across all \WnAll{} paired instances the
+relative makespan change is \WdeltaAll\% (95\% CI \([\WdloAll, \WdhiAll]\),
+p\WpAll), the certification rate rises by \WdcertAll{} percentage points
+(\([\WdcertloAll, \WdcerthiAll]\)) and the share of instances matching the published
+BKS rises by \WdbksAll{} points (\([\WdbksloAll, \WdbkshiAll]\)); \WnzeroAll{} of these
+pairs are ties and therefore carry no information for the test. Because five subsets are
+tested simultaneously, the table also reports Holm--Bonferroni adjusted \(p\)-values
+across the five subset tests; the adjustment leaves every conclusion below unchanged.
+
+The evidence is strongest where the workforce is large. On MSLIB4 the relative
+makespan change is \WdeltaD\% (\([\WdloD, \WdhiD]\), p\WpD, with \WnzeroD{} ties), on
+MSLIB1 \WdeltaA\% (\([\WdloA, \WdhiA]\), p\WpA) and on MSLIB3 \WdeltaC\%
+(\([\WdloC, \WdhiC]\), p\WpC); the certification intervals of the three subsets exclude
+zero as well. On
+MSLIB2 the makespan change is not distinguishable from zero at the \(5\%\) level
+(\(p=\WpB\), \([\WdloB, \WdhiB]\)), while its certification rate still rises by
+\WdcertB{} points (\([\WdcertloB, \WdcerthiB]\)); we therefore describe the aggregated
+model on that subset as no slower and better certified, not as faster. MSLIB5 has
+\WnE{} instances of which \WnzeroE{} are ties, so no Wilcoxon \(p\)-value is defined;
+its certification interval \([\WdcertloE, \WdcerthiE]\) includes zero, and the only
+non-tied instance is the BKS improvement discussed in Section~\ref{sec:improve}.
+Both procedures treat instances as independent draws, so the intervals are conditional
+on the sampled instance set rather than on the whole library.
+
+Instances generated under the same structural parameters are not independent draws, so
+we also resample at the level of \((r,g)\) parameter cells rather than individual
+instances. On MSLIB4 this gives \WcndD{} clusters and widens the makespan interval to
+\(\WcdeltaD\%\) \([\WcdloD, \WcdhiD]\), the certification change to
+\(\WcdcertD\) points \([\WcdcertloD, \WcdcerthiD]\) and the BKS change to
+\(\WcdbksD\) points \([\WcdbksloD, \WcdbkshiD]\); the signs and the exclusion of zero
+survive. Across all subsets the cluster interval for the makespan change is
+\([\WcdloAll, \WcdhiAll]\). On MSLIB2 the cluster interval still contains zero,
+consistent with the instance-level test, and on MSLIB1 and MSLIB3 it does not. The
+wider cluster intervals are the honest ones for a claim about the benchmark, because
+they treat a parameter cell, not a single instance, as the unit of evidence.
+
+\begin{table}[t]
+\centering
+\caption{Paired significance of the differences between the aggregated and the
+resource-indexed model on the intersection of instances solved by both.
+\(\Delta\) is aggregated minus resource-indexed; a negative makespan change means the
+aggregated model is faster. Brackets are 95\% percentile bootstrap intervals
+(10{,}000 resamples, seed 2026); \(p\) is the two-sided Wilcoxon signed-rank test with
+ties removed; \(p\) (Holm) is the Holm--Bonferroni adjustment across the five subset
+tests. Rate differences are in percentage points (pp). The intervals treat
+instances as independent; cluster-level intervals over \((r,g)\) parameter cells are
+reported in the text.}
+\label{tab:stats}
+\input{generated/tab_stats.tex}
+\end{table}
+
+\subsection{What is certifiable?}
+\label{sec:diag}
+
+Table~\ref{tab:diag} crosses the workforce size with the number of distinct skill
+sets and reports certification rate and median gap for the aggregated model;
+Figure~\ref{fig:heatmap} shows the same interaction for both formulations side by side.
+The pattern is clear and is the main qualitative finding of the study:
+
+\begin{itemize}
+\item \emph{An abundant workforce is easy, almost independently of the skill-set
+count.} In the \(r>80\) bucket the aggregated model certifies \(82\%\) of the
+\(g\le4\) instances, \(46\%\) of the \(g=5\)--\(8\) instances and \(58\%\) of the
+\(g=9\)--\(16\) instances, all above the \(37\%\) overall rate: when the workforce is
+large relative to the work content, the assignment is nearly unconstrained and the
+problem reduces to a precedence-constrained scheduling problem.
+\item \emph{A moderate workforce with many skill sets is hard.} The low-certification
+cells are exactly the ones with \(r\le80\) and \(g\ge9\): \(0\%\) at \(r\le16\), \(5\%\)
+at \(17\)--\(40\) and \(24\%\) at \(41\)--\(80\), with median gaps of \(18.8\%\) at
+\(r\le16\), \(13.8\%\) at \(17\)--\(40\) and \(6.4\%\) at \(41\)--\(80\). These are the
+instances on which skill scarcity, not scheduling, drives
+the makespan.
+\item \emph{Workforce size alone is not predictive.} Comparing the \(17\)--\(40\) and
+\(41\)--\(80\) buckets, the certification rate moves only from \(41\%\) to \(52\%\) at
+\(g\le4\) and from \(23\%\) to \(31\%\) at \(g=5\)--\(8\) despite a factor two in
+workforce, whereas the skill-set count separates \(60\%\) from \(0\%\) already within
+\(r\le16\), and \(82\%\) from \(24\%\) across the whole table.
+\end{itemize}
+
+\begin{table}[t]
+\centering
+\caption{Certification rate / median gap (\%) for the aggregated model, by workforce
+size and number of distinct skill sets. Each cell reads
+``instances: certification rate / median gap'' and aggregates one $(r,g)$ stratum;
+empty strata are omitted. The \(r\le16,g\le4\) cell has 304 instances in this table
+but 303 pairs in Figure~\ref{fig:heatmap}, because the table includes the one
+\textsc{Unknown} run that the paired figure excludes.}
+\label{tab:diag}
+\input{generated/tab_diag.tex}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{generated/fig_heatmap.pdf}
+\caption{Certification rate on the MSLIB4 pairs, by workforce size \(r\) and number of
+distinct skill sets \(g\). Each cell counts the pairs falling in it and prints the share
+certified optimal. The resource-indexed model has a lower certification rate in every
+cell; the difference is
+largest exactly in the cells where the workforce is large and the skill sets are few.}
+\label{fig:heatmap}
+\end{figure}
+
+Reading the two panels together also separates the two mechanisms. Where the workforce
+is abundant and the skill sets are few the aggregated model certifies \(82\%\) of the
+\(r>80,\ g\le4\) cell against \(24\%\) for the resource-indexed model, and the
+\(17\)--\(40,\ g\le4\) cell moves from \(15\%\) to \(41\%\): here the gain is the removal
+of interchangeable-worker symmetry at almost no modelling cost. Where the skill sets
+are many and the workforce moderate both formulations collapse to the same near-zero
+rates (\(0\%\) against \(0\%\) at \(r\le16,\ g\ge9\), \(5\%\) against \(4\%\) at
+\(17\)--\(40,\ g\ge9\)), which says that those instances are hard for a reason the
+aggregation does not address: the scarce skills themselves have to be sequenced.
+
+This yields a practical rule: a benchmark study that reports gaps should also report
+the skill-set diversity of its instances, because an improvement on a
+large-workforce/few-skill-set instance means something quite different from an
+improvement on a scarce-workforce/many-skill-set one.
+
+\subsection{Equivalence audit}
+\label{sec:audit}
+
+Across the \PairND{} MSLIB4 pairs the two formulations never disagreed on a proven
+optimum: \EquivViolD{} violations. A one-sided proof, however, is not a contradiction,
+and the audit is only meaningful when this is kept apart: on \(528\) instances the
+resource-indexed model returned \textsc{Optimal} while the aggregated model did not,
+and on \(408\) instances the reverse. In none of these did the non-proving run return a
+better incumbent: it returned the same value in \(460\) cases and a strictly worse one
+in \(476\), so none of them contradicts the certificate of the other model. A genuine contradiction
+(both \textsc{Optimal} with different values) never occurred, which is what exactness
+predicts. The audit is cheap and we recommend it whenever two formulations of the same
+problem are compared.
+
+\subsection{Independent certificate audit}
+\label{sec:certaudit}
+
+The equivalence audit compares two CP-SAT models; a stronger check asks a different
+solver to refute the next smaller makespan. Auditing instances that a published lower
+bound already closes would only relabel that bound, so we deliberately select instances
+the release does not certify: on \(598\) MSLIB4 instances the aggregated model reaches the
+published best-known solution while the published lower bound is strictly below it. From
+these we took the \CertAuditN{} with the smallest workforce (\(r \le \CertAuditRMax\)) and
+solved, with HiGHS on the time-indexed MILP of Section~\ref{sec:baselines}, the pure
+feasibility problem \(C_{\max} \le mk-1\), supplying no published lower bound, with a
+\(30\)\,s time limit and four threads. HiGHS
+returned \textsc{Infeasible} on \CertAuditInfeas{} of \CertAuditN{}, timed out on
+\CertAuditUnknown{}, and never produced a schedule at \(mk-1\)
+(Table~\ref{tab:certaudit}). The \CertAuditInfeas{} refutations are therefore
+new independent optimality certificates for values that the released bounds leave open;
+the \CertAuditUnknown{} timeouts remain open. The MILP uses the
+upper bound to truncate its time horizon and adds the group and skill-pool energetic cuts
+of \eqref{eq:zenergy}--\eqref{eq:skilllb}; in a pilot on one of the audited instances,
+HiGHS did not close the same query within \(30\)\,s without these two devices, which is
+itself a comment on how weak a naive time-indexed encoding is.
+
+All \CertAuditN{} audited instances have a precedence critical path strictly below \(mk\),
+so every refutation involves the workforce rather than precedence alone, and all of them
+have a published lower bound strictly below \(mk\) by construction. None of the
+certificates is therefore implied by the release, and none is a relabelling of a
+published bound.
+
+\begin{table}[t]
+\centering
+\caption{Independent certificate audit. Each instance is an MSLIB4 case where the
+aggregated model reaches the published BKS but the published lower bound is strictly
+below it, so the release does not certify the value. HiGHS then solved the time-indexed
+MILP with \(C_{\max}\le mk-1\) and no published lower bound. ``Resource-driven'' means
+the precedence critical path is strictly below \(mk\).}
+\label{tab:certaudit}
+\input{generated/tab_cert_audit.tex}
+\end{table}
+
+\subsection{Ablation}
+\label{sec:ablation}
+
+The aggregated model has two optional components: the unit expansion, which splits the
+integer group demand \(p_{ig}\) into \(p_{ig}\) unit-demand optional intervals linked by
+\(b_{igk}\Rightarrow b_{ig,k-1}\) (Proposition~\ref{prop:unit}), and the energetic cuts,
+which add per-group energetic inequalities and the static skill-pool bound
+\(C_{\max}\ge\lceil\sum_i \tau_i r_{ij}/|W_j|\rceil\). Table~\ref{tab:ablation} reports
+the four combinations on the \(\AblN\) MSLIB4 instances common to all four variants.
+
+\begin{table}[t]
+\centering
+\caption{Component ablation of the aggregated model on the \(\AblN\) MSLIB4 instances
+common to all four variants (10\,s, 2 threads, seed 0).}
+\label{tab:ablation}
+\input{generated/tab_ablation.tex}
+\end{table}
+
+Neither component is decisive. On the \(\AblN\) common instances the full model
+certifies \(\AblProvFull\%\) and matches the published BKS on \(\AblBksFull\%\) (mean gap
+\(\AblGapFull\%\), median \(\AblGapMedFull\%\)); dropping the unit expansion, the energetic
+cuts, or both certifies \(\AblProvNoUnit\%\), \(\AblProvNoCut\%\) and \(\AblProvNeither\%\),
+and reaches the BKS on \(\AblBksNoUnit\%\), \(\AblBksNoCut\%\) and \(\AblBksNeither\%\). Within
+the fixed budget, removing the two components does not degrade these figures and in fact
+slightly improves them, so the gain reported in the preceding sections is attributable to
+the aggregation itself rather than to either optional strengthening.
+
+Table~\ref{tab:ablationbudget} repeats the same four variants at \(1\), \(10\) and
+\(60\)\,s. The components matter only at the tightest budget. At \(1\)\,s the full
+model certifies \AblBFullCertOne\% with mean gap \AblBFullGapOne\%; removing the energy
+cuts alone drops certification to \AblBNoCutCertOne\% and raises the mean gap to
+\AblBNoCutGapOne\%, while removing both reaches \AblBNeitherCertOne\% certification
+but leaves the mean gap at \AblBNeitherGapOne\%, far above the full model. The energetic
+cuts in particular buy a usable incumbent within the first second, before the search
+has time to recover. From \(10\)\,s onwards the differences collapse: the full model
+reaches \AblBFullCertTen\% and \AblBFullGapTen\% against \AblBNeitherCertTen\% and
+\AblBNeitherGapTen\% without either component, and at \(60\)\,s the corresponding
+figures are \AblBFullCertSixty\%/\AblBFullGapSixty\% and
+\AblBNeitherCertSixty\%/\AblBNeitherGapSixty\%. At the \(10\)\,s operating point used
+throughout the paper, the optional strengthening is therefore worth little in
+certification and slightly negative in mean gap. The gain reported in the preceding
+sections is attributable to the aggregation itself rather than to either optional
+component, and is not an artefact of the \(10\)\,s operating point.
+
+\begin{table}[t]
+\centering
+\caption{Component ablation at three budgets on the \(\AblBN\) MSLIB4 instances common
+to all variants (2 threads, seed 0). Each cell is the certification rate or the mean gap
+relative to the published BKS.}
+\label{tab:ablationbudget}
+\IfFileExists{generated/tab_ablation_budget.tex}{\input{generated/tab_ablation_budget.tex}}{}
+\end{table}
+
+\subsection{Are the gains just symmetry breaking, and how does a MILP compare?}
+\label{sec:baselines}
+
+The resource-indexed model contains a symmetry that can be attacked without changing the
+formulation: within a skill group the workers are interchangeable, so we can require the
+set of \emph{used} workers to be a prefix of the group. This is a valid static break,
+because any feasible assignment can be relabelled so that the used workers are the first
+\(k\); it is also cheap, and it is the natural control for the claim that the gain comes
+from the aggregation rather than from symmetry alone. On the \SymN{} paired instances of
+that sample, the break moves certification from \SymBaseCert\% to \SymSymCert\% and the
+mean gap from \SymBaseGap\% to \SymSymGap\%, while the aggregated model reaches
+\SymCmpCert\% and \SymCmpGap\%. It improves \SymBetter{} incumbents and worsens
+\SymWorse{}, and it never changes a proven optimum---as validity requires---but on
+average it \emph{hurts}: the break redirects the search into a canonical subspace that is
+not necessarily where good incumbents are found quickly. The prefix break therefore does
+not reproduce the aggregation's gain, which is consistent with---though not by itself a
+proof of---the aggregation acting through the smaller model rather than through symmetry
+alone (Table~\ref{tab:sym}).
+
+\begin{table}[t]
+\centering
+\caption{Explicit symmetry breaking on the MSLIB4 sample (10\,s, 2 threads). The table
+covers the \SymN{} pairs with an incumbent under both models; three prefix-break runs
+returned \textsc{Unknown}. The break is valid---it never changes a proven optimum---but
+at a fixed budget it hurts the mean; the prefix break does not reproduce the
+aggregation's gain.}
+\label{tab:sym}
+\IfFileExists{generated/tab_sym.tex}{\input{generated/tab_sym.tex}}{}
+\end{table}
+
+A stronger control is a mixed-integer formulation. We encoded the same exact aggregation
+as a time-indexed MILP and solved it with HiGHS \cite{highs2018}, an open-source
+a modern MILP solver, under the same \(10\)\,s budget and with the published
+lower bound supplied as a valid constraint when one exists. The time-indexed linearisation is only tractable
+on the small-workforce end of the benchmark, so we compare on the \(100\) instances with
+\(r\le\MilpRMax\). There the MILP certifies \MilpCert\% and returns a feasible incumbent
+on only \MilpSolved{} of the \(100\) instances. The resource-indexed CP-SAT model
+certifies \MilpBaseCert\% and the aggregated CP-SAT model \MilpCmpCert\%, with mean gaps
+of \MilpBaseGap\% and \MilpCmpGap\% respectively; the MILP's mean gap over the
+\MilpSolved{} incumbents it does return is \MilpGap\% (Table~\ref{tab:milp}). This is not a straw man: it uses the same aggregation and the
+same budget; it is simply a weaker propagation technology for cumulative constraints at
+this scale. The comparison isolates the contribution---the formulation \emph{and}
+CP-SAT's cumulative propagation, not the formulation alone---and the MILP's weakness
+should be read at this budget and scale, not as a claim about MILP solvers in general.
+
+\begin{table}[t]
+\centering
+\caption{MILP control on the \(100\) smallest-workforce MSLIB4 instances
+(\(r\le\MilpRMax\), 10\,s, 2 threads). The MILP uses the same aggregated formulation,
+linearised over discrete time and solved by HiGHS; ``Solved'' is the number of instances
+on which a feasible incumbent was returned.}
+\label{tab:milp}
+\input{generated/tab_milp.tex}
+\end{table}
+
+\subsection{Can the published BKS be improved?}
+\label{sec:improve}
+
+Across the whole MSLIB4 study the aggregated model improved \BeatDc{} best-known
+solutions listed in the public MSLIB release (v2.2) out of \(5{,}000\) instances. Both
+values sit exactly on the published lower bound: \texttt{MSLIB\_Set4\_2286} at \(24\)
+(lower bound \(24\), listed BKS \(25\)) and \texttt{Set4\_3352} at \(17\) (lower bound
+\(17\), listed BKS \(18\)). They are therefore not new lower bounds but matching schedules
+for a bound the release already contained, which the aggregated model also certifies as
+\textsc{Optimal}; both schedules pass the independent checker. The
+resource-indexed model improved \BeatDb{} of \NDb{} and reached neither value within the
+budget (\(29\) and \(18\)). A concurrent SAT study \cite{vanhoucke2026sat} also reports
+improved lower and upper bounds on this benchmark; where its incumbents coincide with
+ours, the contribution claimed here is the optimality certificate rather than the
+incumbent itself. We additionally ran a dedicated improvement mode, which searches
+only for schedules strictly shorter than the BKS, with a sixfold budget of \(60\)\,s on
+the \ImpN{} MSLIB4 instances on which the aggregated model had the largest gap. The
+mode returned \textsc{Unknown} on all \ImpN{} instances without finding an improving
+schedule. This near-zero improvement is therefore not an artefact of selecting a few
+instances: on the hard tail of the benchmark, a sixfold budget does not move the
+reference value.
+
+This near-zero improvement is informative for MSLIB4. It means that on the well-studied
+subset the published BKS are at or extremely close to the optimum---within one unit on
+the two counterexamples---and that the ``gap to BKS'' of a heuristic and the ``gap to
+the optimum'' are, on that subset, nearly the same quantity. Consequently a reported
+improvement of one or two percent over a MSLIB4 BKS is more likely to reflect variance
+in a heuristic than a genuine advance, unless it is accompanied by a certificate.
+
+The sparse MSLIB5 subset shows that this conclusion does not generalise to the whole
+library. There the aggregated model certifies all \NEc{} instances and improves
+\BeatEc{} published BKS, while the resource-indexed model certifies \ProvEb\% and
+improves none; the improvement is \(6.6\%\) on \texttt{Set5\_7}. Because MSLIB5 has no
+published lower bound, this certificate is solver-internal rather than a match against
+a published bound. We analyse the subset, and audit the improvement with alternative encodings and
+seeds, in Section~\ref{sec:mslib5}. The lesson is that a BKS is evidence, not a
+certificate: on subsets that few heuristics have visited, a certified optimum can move
+the reference value by several percent.
+
+\subsection{Auditing the published best-known solutions}
+\label{sec:bksaudit}
+
+Before interpreting a gap to a BKS, it is worth checking the internal consistency of the
+reference values themselves. For MSLIB1--4 the release provides both a BKS and a lower
+bound. Across the \BksAuditWithLb{} instances with a positive published lower bound, no
+BKS lies below its bound (\BksAuditViol{} violations), so the reference values are at
+least consistent. The converse is far from true: on MSLIB4, \BksFourAbove{} of
+\BksFourN{} BKS (\BksFourAbovePct\%) are \emph{strictly above} the published lower bound,
+by up to \BksFourMax\% (Table~\ref{tab:bksaudit}). Those are instances on which the BKS is
+not certified by the release itself, and on which a heuristic gap has two components: the
+distance of the heuristic to the optimum and the distance of the BKS to the optimum.
+
+\begin{table}[t]
+\centering
+\caption{Consistency of the published best-known solutions against the published lower
+bounds. MSLIB5 has no published bound. ``max'' is the largest \((BKS-LB)/LB\) in percent.}
+\label{tab:bksaudit}
+\input{generated/tab_bks_audit.tex}
+\end{table}
+
+Table~\ref{tab:bksgap} splits the MSLIB4 gap distribution by whether the aggregated model
+certified the instance. For the \BksGapCertN{} certified instances the gap to the BKS is
+zero on \BksGapCertZero\% of them, and the only exceptions are the two certified
+improvements; the BKS is therefore almost always the optimum on the part of the benchmark
+that can be closed. For the \BksGapUncN{} uncertified instances that returned a schedule,
+the mean gap is \BksGapUncMean\%, the median \BksGapUncMed\% and the 90th percentile
+\BksGapUncPninety\%, with \BksGapUncGtFive\% above \(5\%\). But \BksGapUncZero\% of those uncertified
+instances match the BKS exactly: a zero gap does not imply optimality, because the BKS
+itself may be above the optimum. This is the quantitative version of the statement that
+a BKS is evidence, not a certificate.
+
+\begin{table}[t]
+\centering
+\caption{Gap to the published BKS on MSLIB4, split by certification status of the
+aggregated model. ``gap$=0$'' and ``gap$>5$'' are percentages of the row; the remaining
+columns are percentages.}
+\label{tab:bksgap}
+\input{generated/tab_bks_gap.tex}
+\end{table}
+
+\subsection{A worked example: 60 workers, four pools, one certified unit}
+\label{sec:industrial}
+
+\texttt{Set4\_2286} is a synthetic 32-activity MSLIB4 instance with \IndR{} workers and
+\IndS{} skills, but only \IndG{} distinct skill sets; we use it as a worked example
+because its skill structure is representative of multi-skilled crews, not because it is a
+field study. The published BKS is \IndBks{} and the published lower bound is \IndLb. The
+aggregated model proves optimality at \IndMk{} in \IndSec\,s under the same protocol as
+the benchmark runs (\(10\)\,s, two threads, no injected lower bound, seed~\IndSeed;
+Table~\ref{tab:industrial}), and the reconstructed schedule passes the independent
+checker. The resource-indexed model returns \(29\) after the full \(10\)\,s. The gap of
+one unit is therefore not a noise-level improvement: the certificate says that \(25\) is
+infeasible.
+
+\begin{table}[t]
+\centering
+\caption{The worked example \texttt{Set4\_2286}. ``Workers used'' counts distinct
+workers that receive at least one activity in the reconstructed schedule.}
+\label{tab:industrial}
+\input{generated/tab_industrial.tex}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{generated/fig_pool_load.pdf}
+\caption{Pool load of the certified optimum. Each curve is the number of workers of one
+skill pool that are busy in each period; the legend gives the pool capacity.
+\(G_1\) (21 workers) masters skills \(1\)--\(4\), \(G_2\) (19) skills \(1\)--\(3\),
+\(G_3\) (19) skill \(2\), and \(G_4\) (1) skills \(1\)--\(2\). The two broad-skill pools
+\(G_1\) and \(G_2\) stay at or near capacity for almost the whole project, the
+skill-\(2\)-only pool \(G_3\) falls from \(19\) to \(8\) busy workers by the end, and the
+single-worker pool \(G_4\) is occupied at almost every period, so it has no reserve.}
+\label{fig:poolload}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.88\linewidth]{generated/fig_gantt_worker.pdf}
+\caption{Worker-level Gantt of the same schedule. Rows are workers, grouped by skill pool
+and separated by horizontal rules; bar labels are activity numbers. The plan uses all
+\IndUsed{} workers at some point, reaches a peak concurrency of \IndPeak{}, and attains
+an average workforce utilisation of \IndUtil\%.}
+\label{fig:ganttworker}
+\end{figure}
+
+The two views answer different management questions. The pool-load curve
+(Figure~\ref{fig:poolload}) is what a planner needs: it shows which pool carries the
+load and where slack remains. The worker-level Gantt
+(Figure~\ref{fig:ganttworker}) is what a shift supervisor needs; it shows that all
+\IndUsed{} workers are used, that peak concurrency reaches \IndPeak{}, and that average
+utilisation is \IndUtil\%. The instance is resource-bound rather than precedence-bound:
+its precedence critical path is \IndCp{} against a makespan of \IndMk, so the schedule is
+limited by the workforce, not by the network. Three implications follow.
+
+\begin{itemize}
+\item \emph{The bottleneck is the broad-skill pool, not the total headcount.} The two
+pools that can cover skills \(1\) and \(3\) (\(G_1\) with \IndGmax{} workers and \(G_2\)
+with \(19\)) run at capacity almost throughout, while the skill-\(2\)-only pool \(G_3\)
+falls from \(19\) busy workers at its peak to \(8\) in the last periods and the
+single-worker pool \(G_4\) is occupied at almost every period. Adding a worker who
+masters only skill \(2\) would add capacity where it is not binding; cross-training a
+\(G_3\) worker in skill \(1\) or \(3\) would relieve the binding pool.
+\item \emph{The plan is communicable without naming individuals.} The aggregated model
+decides only how many workers each activity draws from each pool; the reconstruction then
+names them greedily. A planner can publish the pool-level plan and let the supervisor
+resolve the names, which is exactly the operational freedom a multi-skilled workforce
+provides. This is also why the same certified plan survives absence: any worker of the
+same pool can replace another.
+\item \emph{The one-unit gap is real.} Because \(24\) is certified and \(25\) is not
+feasible, a plan that reports \(25\) is not within measurement noise of the optimum; it
+is one unit above a proven bound. On this instance the difference between the two
+formulations is not a runtime curiosity but a different answer to the planning question.
+\end{itemize}
+
+\subsection{The MSLIB5 subset in detail}
+\label{sec:mslib5}
+
+MSLIB5 is qualitatively different from MSLIB1--4. Its \(19\) categorical instances are
+empirical project instances rather than synthetic ones, and they vary in size and
+network structure: \(n=\MsFiveNMin\)--\(\MsFiveNMax\) activities,
+\(r=\MsFiveRMin\)--\(\MsFiveRMax\) workers, \(s=\MsFiveSMin\)--\(\MsFiveSMax\) skills
+and \(g=\MsFiveGMin\)--\(\MsFiveGMax\) distinct skill sets (Table~\ref{tab:datasets}).
+The archive also contains \(20\) hierarchical variants, which reach \(209\) activities
+but carry skill levels; those levels break the interchangeability of workers and are
+outside the scope of this study. None of the \(19\) categorical instances has a
+published lower bound, so certification cannot come from matching a published bound:
+it has to come from the solver.
+
+Table~\ref{tab:mslib5} lists every instance. Both formulations reproduce the published
+BKS on \(18\) of the \(19\); the aggregated model certifies all \(19\) and solves each
+in under one second (median \MsFiveCmpMedSec\,s, maximum \MsFiveCmpMaxSec\,s), whereas
+the resource-indexed model certifies \(18\) (median \MsFiveBaseMedSec\,s). The whole
+difference is concentrated in one instance, \texttt{Set5\_7}: the aggregated model
+proves optimality at \SetFiveSevenCmpMk{} in \SetFiveSevenCmpSec\,s against a published
+BKS of \SetFiveSevenBks, while the resource-indexed model returns
+\SetFiveSevenBaseMk{} after the full \(10\)\,s with a dual bound of \(229\). On this
+instance the aggregation improves the reference value by \SetFiveSevenGain\% and
+certifies the improvement.
+
+\begin{table}[t]
+\centering
+\caption{All \(19\) categorical MSLIB5 instances. ``Base'' is the resource-indexed
+model and ``Aggr.'' the skill-group aggregated model; both use \(10\)\,s and two
+threads. The bold entry is the only instance on which the two models return different
+makespans.}
+\label{tab:mslib5}
+\input{generated/tab_mslib5.tex}
+\end{table}
+
+Four observations follow. First, \emph{sparse subsets are where a BKS is least
+trustworthy}. On MSLIB4, \(5{,}000\) instances and several independent studies have
+pushed the reference values to within one unit of the optimum
+(Section~\ref{sec:improve}). On MSLIB5, one of \(19\) listed values is \(6.6\%\) above
+the certified optimum. A gap reported against such a value is not a gap to the
+optimum, and the difference is large enough to reverse a ranking between algorithms.
+
+Second, \emph{instance size is not difficulty}. The largest instances in this subset
+(\(n=95\)) are closed by both formulations in a fraction of a second, whereas the only
+instance that the resource-indexed model fails to close has \(n=36\). What separates
+them is the interaction of workforce size and skill-set structure already identified in
+Section~\ref{sec:diag}, not the activity count.
+
+Third, \emph{the value of the aggregation is in the tail, not in the average}. On
+\(18\) of the \(19\) instances the two models agree and both close; the formulation
+changes the answer only on the one open case. A benchmark average over MSLIB5 would
+therefore report a \(0.4\%\) difference and hide the fact that the difference is
+qualitative: a certified optimum versus a \(0.4\%\) gap on a wrong reference value.
+
+Fourth, \emph{the certificate is reproducible but not cheap to replicate in a second
+encoding}. The \(254\) value is not a lucky incumbent: we re-solved the instance with
+the unit expansion disabled, with the energetic cuts disabled, with both disabled, and
+with three different seeds, and all \VerifyCompactRuns{} configurations return
+\textsc{Optimal} at \(254\), with every reconstructed schedule passing the independent
+checker. We also ran four checks restricted to \(mk\le253\): the resource-indexed model
+with and without the prefix break, a time-indexed CP-SAT model and a HiGHS MILP. All
+returned \textsc{Unknown} after \(120\)\,s: none found a schedule below \(254\), and none
+contradicted it, but none independently proved infeasibility. The transfer of the
+certificate to the original problem therefore rests on the exactness theorem
+(Theorem~\ref{thm:exact}), which is a proof, rather than on a second solver. The
+practical recommendation is still to re-run a surprising improvement with different
+options and seeds, and to report which part of the claim is a solver certificate and
+which part is a proof by exactness.
+
+\subsection{Does the advantage survive a different time budget?}
+\label{sec:budget}
+
+Every comparison so far uses a 10\,s budget, which invites the objection that the
+result measures the two formulations at one arbitrarily chosen operating point. We
+therefore repeated the protocol at 1, 5, 30 and 60\,s on exactly the same instance
+sets, with the same seed and the same two threads; the 10\,s column is the main
+experiment itself, so for MSLIB1--3 and MSLIB5 the five columns use the same instance
+set as the main experiment and, at 10\,s, reproduce Table~\ref{tab:main}; MSLIB4 is
+represented throughout by the 1{,}000-instance sample, whose 10\,s value therefore
+differs from the figure over all 5{,}000 instances. Certification is counted over the instance set
+used in the sweep, and an instance that yields no schedule within the budget is counted
+as not certified. The denominator is therefore constant across budgets, and the 1\,s
+column is not silently restricted to the easy instances. The sweep cost \(117\) CPU-hours
+in total; Table~\ref{tab:budget} and Figure~\ref{fig:budget} report the result.
+
+\begin{table}[t]
+\centering
+\caption{Certification rate (\%) against the time budget. Each cell is
+resource-indexed\,/\,aggregated. Denominators are the instance sets used in the sweep
+(the paired sets of the main experiment), so an instance without a schedule inside the budget
+counts as not certified; the 1\,s--60\,s columns therefore use the same denominator as
+the 10\,s column. For MSLIB1--3 and MSLIB5 the 10\,s column reproduces
+Table~\ref{tab:main}. MSLIB4 is represented
+throughout this sweep by a stratified sample of 1{,}000 instances, not by the 5{,}000
+used in Table~\ref{tab:main}, whose 10\,s value consequently differs from the
+figure over all 5{,}000 instances.}
+\label{tab:budget}
+\input{generated/tab_budget_cert.tex}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{generated/fig_budget.pdf}
+\caption{Certification rate against the time budget, aggregated model (squares) versus
+resource-indexed model (circles). Each point is computed on the full instance set,
+timeouts included. The two curves never cross, and the ordering at 1\,s already has
+the same sign as the ordering at 60\,s.}
+\label{fig:budget}
+\end{figure}
+
+The aggregated model has the higher certification rate in all twenty-five
+cells (five subsets times five budgets), so the sign of the comparison does not depend on the budget. What
+changes is the size of the effect. At 1\,s it is largest: on MSLIB1 the aggregated
+model certifies \(78.0\%\) against \(53.5\%\), on MSLIB2 \(73.9\%\) against \(48.7\%\)
+and on MSLIB3 \(78.5\%\) against \(54.8\%\). Part of this difference is not
+optimality at all but feasibility: within 1\,s the resource-indexed model produces no
+schedule for 104 of the 400 MSLIB1 instances and for 423 of the 1000 MSLIB4 instances,
+while the aggregated model leaves only 22 and 146 unsolved. The aggregation thus pays
+off first as time-to-first-solution, which is what a practitioner with a hard deadline
+actually experiences.
+
+With more time the two models converge upward and the gap narrows, but it does not
+close: at 60\,s the aggregated model certifies \(91.2\%\) against \(88.5\%\) on
+MSLIB1, \(92.2\%\) against \(88.2\%\) on MSLIB3, and \(45.4\%\) against \(29.0\%\) on
+MSLIB4. The MSLIB4 gap is the most persistent, which is consistent with
+Figure~\ref{fig:heatmap}: that subset is where the workforce is large and the skill
+sets few, exactly the regime in which removing worker symmetry pays. On MSLIB5 both
+models are flat across the whole sweep (\(94.7\%\) and \(100.0\%\) from \(1\)\,s
+onwards), so the subset carries no information about the budget and is shown only for
+completeness.
+
+A second way to read the same numbers is as a budget equivalence. On MSLIB1, MSLIB3
+and MSLIB4 the aggregated model reaches at 10\,s a certification rate that the
+resource-indexed model does not reach even at 60\,s; on MSLIB2 the two are equal
+(\(89.6\%\) each). In other words, on three of the four non-trivial subsets the
+resource-indexed formulation cannot buy with six times the budget what the aggregated
+formulation obtains at the nominal budget. The fraction of instances solved to the
+published BKS shows the same ordering (Table~\ref{tab:budgetbks}), which rules out the
+explanation that the aggregated model merely converts more instances into feasible but
+mediocre schedules.
+
+\begin{table}[t]
+\centering
+\caption{Fraction of instances (\%) whose makespan equals the published BKS, same
+layout and denominators as Table~\ref{tab:budget}.}
+\label{tab:budgetbks}
+\input{generated/tab_budget_bks.tex}
+\end{table}
+
+\subsection{Seed robustness}
+\label{sec:seed}
+
+The main study fixes the solver seed at \(0\), which leaves open the objection that the
+paired difference is an artefact of one random stream. We repeated the
+\(1{,}000\)-instance MSLIB4 sample with \SeedNSeeds{} further seeds (\(1\)--\(5\)), both
+formulations, the same \(10\)\,s / two-thread budget, and the same instance set. Table
+~\ref{tab:seed} reports each seed separately. Across seeds the aggregated model
+certifies \SeedCmpCertMean\% (sd \SeedCmpCertSd) against \SeedBaseCertMean\%
+(sd \SeedBaseCertSd), reaches the BKS on \SeedCmpBksMean\% against \SeedBaseBksMean\%,
+and the paired mean makespan change is \(\SeedDeltaMean\%\) (sd \SeedDeltaSd), with a
+pooled median paired change of \(\SeedDeltaPoolMed\%\). No seed
+reverses the ordering, and the seed-to-seed variation is an order of magnitude smaller
+than the difference between the two models. The single-seed protocol is therefore not
+driving the conclusions. The seed sample is stratified and deliberately over-represents
+the harder workforce buckets, so its changes are larger in magnitude than in the full
+study: the pooled median is \(\SeedDeltaPoolMed\%\) against a full-study median of
+\(\PairDeltaMedD\%\), and the mean is \(\SeedDeltaMean\%\) against \(\PairDeltaD\%\).
+The sign and the ordering are the same in both samples, which is the relevant robustness
+statement.
+
+\begin{table}[t]
+\centering
+\caption{Seed robustness on the \(1{,}000\)-instance MSLIB4 sample, \(10\)\,s and two
+threads. ``$\Delta$ mean'' is aggregated minus resource-indexed.}
+\label{tab:seed}
+\IfFileExists{generated/tab_seed.tex}{\input{generated/tab_seed.tex}}{}
+
+\par\smallskip\footnotesize Seed~0 is the main \(5{,}000\)-instance run of
+Table~\ref{tab:main} (mean change \(\PairDeltaD\%\)); it is not a row here because the
+sample differs.
+\end{table}
+
+\subsection{Thread sensitivity}
+\label{sec:threads}
+
+The main protocol uses two threads, which raises a specific objection: CP-SAT uses a
+parallel portfolio, and one formulation might benefit more from additional workers. We
+therefore repeated the \(300\)-instance stratified MSLIB4 sample at \(1\), \(2\) and
+\(4\) search threads, with the same \(10\)\,s budget, seed \(0\) and instance set
+(Table~\ref{tab:threads}). At one thread the aggregated model certifies
+\ThrOneCmpCert\% against \ThrOneBaseCert\%, the median gap to BKS is
+\ThrOneCmpGap\% against \ThrOneBaseGap\%, and the paired median change is
+\(\ThrOneDelta\%\) (the mean, \(\ThrOneMean\%\), is inflated by a few resource-indexed
+runs that stall with incumbents several times the BKS). At two threads the figures are
+\ThrTwoCmpCert\% against \ThrTwoBaseCert\% and a median change of \(\ThrTwoDelta\%\); at
+four threads they are \ThrFourCmpCert\% against \ThrFourBaseCert\% and
+\(\ThrFourDelta\%\). The ordering never reverses at any thread count. The gap-to-BKS
+advantage is largest at one thread (median gap \ThrOneCmpGap\% against
+\ThrOneBaseGap\%), while the certification advantage is largest at two to four threads.
+Both models benefit from the portfolio, and the aggregated model's advantage persists at
+every thread count rather than appearing only when parallel search is available; the
+result is therefore not an artefact of CP-SAT's parallel search.
+
+\begin{table}[t]
+\centering
+\caption{Thread sensitivity on the \(300\)-instance stratified MSLIB4 sample
+(10\,s, seed 0). ``base'' is the resource-indexed model and ``aggr.'' the aggregated
+model; gaps and \(\Delta\) are medians (aggregated minus resource-indexed, \%). Mean
+paired changes are quoted in the text.}
+\label{tab:threads}
+\IfFileExists{generated/tab_threads.tex}{\input{generated/tab_threads.tex}}{}
+\end{table}
+
+\subsection{External validity on iMOPSE}
+\label{sec:imopse}
+
+MSLIB is unusually redundant: up to \(838\) workers share four skill sets. To what extent
+does the conclusion depend on that redundancy? We repeated the comparison on
+\(200\) instances of the independent iMOPSE benchmark \cite{myszkowski2015hantco},
+stratified across its seven families (Small, d36, d45, Dense, GenRegular, GenBig,
+NoConstr). iMOPSE differs in two ways: each activity needs a single worker with a given
+skill level, and salary enters the original multi-objective formulation. We study the
+makespan version and group workers by their full skill-level vector, which preserves
+Theorem~\ref{thm:exact}; the reconstruction then assigns a concrete eligible worker
+greedily inside the chosen group. The median ratio \(r/g\) is \ImopseNGroupsMed{} on
+iMOPSE against \(6.2\) on MSLIB4: outside one family the benchmark sits in the identity
+regime in which the two formulations are equivalent as optimisation models.
+
+Across the \ImopseN{} instances the aggregated model certifies \ImopseCertCmp\% against
+\ImopseCertBase\% for the resource-indexed model. Both models return a schedule on
+\ImopseBoth{}; on these the aggregated model is better on \ImopseBetter{} instances,
+equal on \ImopseEqual{} and worse on \ImopseWorse{}, with a mean makespan change of
+\(\ImopseDelta\%\) (Table~\ref{tab:imopse}). The remaining instances are solved by only
+one model (\ImopseBaseOnly{} by the resource-indexed one, \ImopseCmpOnly{} by the
+aggregated one, \ImopseNeither{} by neither). The large number of
+ties and the near-zero mean are exactly what the identity argument predicts: when
+\(g=r\), the two models differ only in whether the group choice is written down
+explicitly, and the better/worse pairs are of either sign, i.e.\ search variance rather
+than a systematic effect. The exception is instructive: in the NoConstr family the
+median \(r/g\) is \ImopseNcRatio, and there the aggregated model certifies
+\ImopseNcCertCmp\% against \ImopseNcCertBase\% and reduces the mean makespan by
+\ImopseNcGain\%---a qualitative change, not a constant-factor speed-up. The external
+experiment therefore does not show a universal advantage; it shows that the advantage
+tracks the redundancy of the workforce, which is exactly the mechanism identified on
+MSLIB. The \(310\) iMOPSE instances are part of the public repository and are parsed by
+the same code path as the original MS-RCPSP experiments.
+
+\begin{table}[t]
+\centering
+\caption{External validity on \(200\) iMOPSE instances (10\,s, two threads, seed 0).
+``$r/g$ med.'' is the median worker-to-skill-vector ratio; ``certified b/a'' is the
+certification rate (\%) of the resource-indexed and aggregated models; the
+better/tie/worse columns compare makespans on the instances for which both models
+return a schedule.}
+\label{tab:imopse}
+\IfFileExists{generated/tab_imopse.tex}{\input{generated/tab_imopse.tex}}{}
+\end{table}
+
+\subsection{Heuristics and certificates at the same budget}
+\label{sec:heur}
+
+The comparison so far is between two exact models. A practitioner also wants to know
+what a strong heuristic delivers at the same \(10\)\,s. We therefore ran a team-aware
+multi-start SGS with forward--backward improvement (SGS-PR): each restart builds a
+topological activity list from one of five priority rules (LFT, SPT, MTS, GRPW,
+random), assigns workers with a skill-scarcity, flexibility, load or random rule, and
+applies right-then-left justification; the best restart is kept. Every schedule is
+checked by the same independent checker. On the \HeurN{} paired instances it is feasible
+on \HeurFeas\% of them, reaches the published BKS on \HeurReach\%, and has a mean gap of
+\(\HeurGap\%\) (median \HeurMedGap\%), but it certifies nothing: a heuristic has no
+certificate to offer. The resource-indexed model has gap \(\HeurBaseGap\%\) and
+certifies \HeurBaseCert\%, and the aggregated model has gap \(\HeurAggGap\%\) and
+certifies \HeurAggCert\% (Table~\ref{tab:heur}).
+
+The table answers the question a practitioner actually asks. If the goal is a good
+schedule within seconds, SGS-PR is competitive: its mean gap is lower than either
+CP-SAT model, and it reaches the BKS on \HeurReach\% of the instances. On MSLIB4, the hardest
+subset, it even has a slightly lower mean gap than the aggregated model
+(\(\HeurFourGap\%\) against \(\HeurFourAggGap\%\)), but the aggregated model certifies
+\(\HeurFourAggCert\%\) of those instances while the heuristic certifies none. If the goal is a claim
+that cannot be contradicted---a proof of optimality, or a bound a planner can
+defend---only the exact models deliver, and the aggregated model delivers it for
+\HeurAggCert\% of the instances at a lower gap than the resource-indexed model, which
+certifies \HeurBaseCert\%, while reaching the BKS on \HeurAggReach\%. The two approaches are therefore
+complements, not substitutes: the relevant question is not which is faster, but which
+artefact the decision needs. We refer to the dedicated SAT study \cite{vanhoucke2026sat}
+for a SAT-based comparison; a from-scratch encoding would not be a fair representative
+of that line of work.
+
+\begin{table}[t]
+\centering
+\caption{Same-budget comparison (\(10\)\,s, seed 0) on \HeurN{} instances paired with
+the CP-SAT runs. SGS-PR is a multi-start priority-rule SGS with forward--backward
+improvement; it never certifies, so its certificate column is zero by definition.
+``gap'' is the mean percentage above BKS; ``cert'' is the percentage of instances
+certified (CP-SAT optimal, or makespan equal to the published lower bound). The BKS-hit
+rates are \HeurReach\% (SGS-PR), \HeurBaseReach\% (resource-indexed) and
+\HeurAggReach\% (aggregated). The gap of a method that is feasible on all instances is
+not directly comparable with the gap of a model that leaves some instances unsolved;
+the feasibility rates are \(100.0\%\) (SGS-PR), \(99.9\%\) (resource-indexed) and
+\(99.4\%\) (aggregated).}
+\label{tab:heur}
+\IfFileExists{generated/tab_heur.tex}{\input{generated/tab_heur.tex}}{}
+\end{table}
+
+\section{Discussion}
+\label{sec:discussion}
+
+\paragraph{Why the aggregation works}
+The aggregated model removes two kinds of waste at once. It removes \emph{symmetry}:
+permuting the workers of a group leaves the resource-indexed model unchanged but
+produces \(|G_g|!\) equivalent branches. And it removes \emph{irrelevant detail}: the
+identity of the worker serving a skill never matters, only the count, because workers
+of a group are interchangeable by construction. What remains is a scheduling problem
+with \(K\) cumulative resources, i.e.\ a problem close to the classical RCPSP, for
+which CP-SAT is mature.
+
+\paragraph{Why it is not always better}
+When the workforce is small and the skill sets are all distinct (\(K = R\)), the
+aggregation is the identity, and the two models coincide. When the workforce is very
+large but the instance is easy, both models certify quickly and the difference is
+runtime. The gains concentrate in the intermediate regime, which is also the regime
+where the BKS are open and where a benchmark comparison is meaningful.
+
+\paragraph{Implications for benchmarking}
+Four recommendations follow. (1) Report certification, not only gaps: an instance
+whose bound equals its BKS contributes no information about solution quality.
+(2) Report the skill-set structure of the instances, because it predicts difficulty
+much better than the workforce size. (3) When claiming an improvement over BKS,
+state the budget and the seed policy, and, where possible, provide a certificate.
+(4) Audit the reference values themselves against their published bounds: a BKS that
+lies above its own lower bound cannot certify anything, and on MSLIB4 a third of the
+BKS are in exactly that state (Section~\ref{sec:bksaudit}).
+
+\paragraph{Limitations}
+We study the categorical variant only; the hierarchical variants of MSLIB require
+skill levels, which break the interchangeability argument and would need a different
+aggregation (grouping by level vector rather than by skill set); Appendix~\ref{app:extra}
+prototypes this extension on the \(20\) hierarchical MSLIB5 instances, but we do not
+study it at scale.
+The multi-seed study covers five seeds on the \(1{,}000\)-instance sample rather than
+the full \(5{,}000\), and the MILP control uses an open-source time-indexed formulation
+on the small-workforce end of that sample, not a commercial branch-and-bound at full
+scale; a commercial MILP on the full benchmark is a natural next step, and so is a
+comparison with the specialised CP and MaxSAT encodings of
+\cite{young2017cp,bermeo2026sat}, which are tuned to the much smaller MSPSP InstLib
+family and would have to be re-engineered for MSLIB-scale instances.
+
+\section{Conclusion}
+\label{sec:conclusion}
+
+We showed that the workforce of the MS-RCPSP can be aggregated into homogeneous skill
+groups without loss of generality, that the resulting formulation is exact and much
+smaller, and that on the MSLIB benchmark it certifies more instances and halves the gap
+of the standard resource-indexed formulation at the same computational budget. The
+study also produces a diagnosis of what is certifiable in this benchmark, a near-zero
+improvement rate on MSLIB4 BKS---two one-unit improvements at the published lower bound
+in \(5{,}000\) instances---that motivates reading gaps through certificates, and one
+certified counterexample on MSLIB5 showing that a published BKS can be several percent
+above the optimum. The comparison survives five additional seeds, an explicit
+symmetry-breaking control, a 1/2/4-thread sensitivity study, an independent HiGHS
+infeasibility audit at \(mk-1\) on 50 instances whose published lower bound does not
+close them, and a 200-instance external
+check on iMOPSE that shows the gain tracks workforce redundancy; a time-indexed MILP
+control is far behind both CP-SAT models at this budget. The gain is therefore not an artefact of one
+random stream, of worker symmetry alone, of the parallel portfolio, or of the CP-SAT
+cumulative propagator being compared with a weaker exact model.
+
+\section*{Reproducibility}
+All instances, the two formulations, the reconstruction routine, the independent
+checker, the scanning driver, the time-indexed MILP control, the independent HiGHS
+certificate audit, the BKS/lower-bound audit, the iMOPSE external-validity driver, the
+thread-sensitivity driver and the scripts that regenerate every table and figure in this
+paper from the raw JSONL logs are part of the accompanying code. Tables and figures are
+generated by scripts; the few counts quoted directly in the text are cross-checked
+against the same logs. The
+archive carries \texttt{CITATION.cff} and \texttt{.zenodo.json}; a DOI is minted by
+Zenodo at the first public release and is therefore not hard-coded here.
+
+\section*{CRediT authorship contribution statement}
+\textbf{Zhenxin Liu:} Conceptualization, Methodology, Software, Validation, Formal
+analysis, Investigation, Data curation, Writing -- original draft, Writing -- review
+and editing.
+
+\section*{Declaration of competing interest}
+The author declares that he has no known competing financial interests or personal
+relationships that could have appeared to influence the work reported in this paper.
+
+\section*{Data availability}
+The MSLIB benchmark is publicly available. The two formulations, the reconstruction and
+checking routines, the scanning driver, the certificate and BKS audits, the iMOPSE
+external-validity driver and the scripts that regenerate every table from the raw JSONL
+logs are provided as supplementary material and will be released in a public repository
+upon acceptance, with the archival metadata already prepared (\texttt{CITATION.cff},
+\texttt{.zenodo.json}). The iMOPSE instances are taken from the public iMOPSE repository
+and are redistributed only through their original release.
+
+\section*{Funding}
+This research received no specific grant from any funding agency in the public,
+commercial, or not-for-profit sectors.
+
+\appendix
+\section{Additional exactness and scope checks}
+\label{app:extra}
+
+\paragraph{Micro-instance exhaustive audit}
+We generated 1{,}000 random tiny instances (6--10 activities, 3--6 workers,
+2--4 skills, demands of one or two workers) and solved each with three independent
+encodings: the resource-indexed model, the skill-group aggregated model, and a
+time-indexed model with one binary variable per (activity, worker, start time), which
+shares neither interval nor cumulative constraints with the other two. All three
+returned the same optimal makespan on every instance, and every schedule returned by
+the two interval models passed the checker. On the 192 instances with at most six
+activities we additionally enumerated all start-time vectors and all fixed
+worker-to-role assignments by backtracking; the exhaustive optimum agreed in all 192
+cases. The audit is reproducible with \texttt{scripts/mslib\_tiny\_equivalence.py}.
+
+\paragraph{Level-vector aggregation prototype}
+The hierarchical MSLIB5 variants attach a level to every skill, so workers with the
+same skill set but different levels are no longer interchangeable. Grouping workers by
+their full level vector instead of by their skill set preserves the argument of
+Theorem~\ref{thm:exact}. On the 20 hierarchical instances (55--209 activities, 30--48
+workers, six skills, three levels), this prototype proves optimality of the makespan
+version on all 20 within the 10\,s budget (0.03--2.72\,s), and on the 15 instances with at most 95 activities the
+resource-indexed model returns the same optimum. The 30--48 workers collapse into
+9--13 level-vector groups. This prototype covers makespan minimisation only; the
+RLF/CRS/HRU/QRP variants with deadlines or cost objectives remain outside the scope of
+this study.
+
+\small
+\setlength{\bibsep}{1pt plus 0.2ex}
+\bibliographystyle{elsarticle-num}
+\bibliography{refs}
+
+\end{document}

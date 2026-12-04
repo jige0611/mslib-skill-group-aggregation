@@ -1,0 +1,215 @@
+\begin{thebibliography}{10}
+\expandafter\ifx\csname url\endcsname\relax
+  \def\url#1{\texttt{#1}}\fi
+\expandafter\ifx\csname urlprefix\endcsname\relax\def\urlprefix{URL }\fi
+\expandafter\ifx\csname href\endcsname\relax
+  \def\href#1#2{#2} \def\path#1{#1}\fi
+
+\bibitem{blazewicz1983complexity}
+J.~Bla\.{z}ewicz, J.~K. Lenstra, A.~H.~G. Rinnooy~Kan, Scheduling subject to
+  resource constraints: Classification and complexity, Discrete Applied
+  Mathematics 5~(1) (1983) 11--24.
+\newblock \href {https://doi.org/10.1016/0166-218X(83)90012-4}
+  {\path{doi:10.1016/0166-218X(83)90012-4}}.
+
+\bibitem{myszkowski2015hantco}
+P.~B. Myszkowski, M.~E. Skowro{\'n}ski, {\L}.~P. Olech, K.~O{\'s}liz{\l}o,
+  Hybrid ant colony optimization in solving multi-skill resource-constrained
+  project scheduling problem, Soft Computing 19~(12) (2015) 3599--3619.
+\newblock \href {https://doi.org/10.1007/s00500-014-1455-x}
+  {\path{doi:10.1007/s00500-014-1455-x}}.
+
+\bibitem{lin2020gphh}
+J.~Lin, L.~Zhu, K.~Gao, A genetic programming hyper-heuristic approach for the
+  multi-skill resource constrained project scheduling problem, Expert Systems
+  with Applications 140 (2020) 112915.
+\newblock \href {https://doi.org/10.1016/j.eswa.2019.112915}
+  {\path{doi:10.1016/j.eswa.2019.112915}}.
+
+\bibitem{laszczyk2019ntga2}
+M.~Laszczyk, P.~B. Myszkowski, Improved selection in evolutionary
+  multi-objective optimization of multi-skill resource-constrained project
+  scheduling problem, Information Sciences 481 (2019) 412--431.
+\newblock \href {https://doi.org/10.1016/j.ins.2019.01.002}
+  {\path{doi:10.1016/j.ins.2019.01.002}}.
+
+\bibitem{vermeire2025priority}
+G.~Vermeire, M.~Vanhoucke, A priority rule heuristic for the multi-skilled
+  resource-constrained project scheduling problem, Applied Soft Computing
+  (2025) 112776\href {https://doi.org/10.1016/j.asoc.2025.112776}
+  {\path{doi:10.1016/j.asoc.2025.112776}}.
+
+\bibitem{snauwaert2023mslib}
+J.~Snauwaert, M.~Vanhoucke, A classification and new benchmark instances for
+  the multi-skilled resource-constrained project scheduling problem, European
+  Journal of Operational Research 307~(1) (2023) 1--19.
+\newblock \href {https://doi.org/10.1016/j.ejor.2022.05.049}
+  {\path{doi:10.1016/j.ejor.2022.05.049}}.
+
+\bibitem{bellenguez2007bb}
+O.~Bellenguez-Morineau, E.~N{\'e}ron, A branch-and-bound method for solving
+  multi-skill project scheduling problem, RAIRO -- Operations Research 41~(2)
+  (2007) 155--170.
+\newblock \href {https://doi.org/10.1051/ro:2007015}
+  {\path{doi:10.1051/ro:2007015}}.
+
+\bibitem{young2017cp}
+K.~D. Young, T.~Feydy, A.~Schutt, Constraint programming applied to the
+  multi-skill project scheduling problem, in: Principles and Practice of
+  Constraint Programming (CP 2017), Vol. 10416 of Lecture Notes in Computer
+  Science, 2017, pp. 308--317.
+\newblock \href {https://doi.org/10.1007/978-3-319-66158-2_20}
+  {\path{doi:10.1007/978-3-319-66158-2_20}}.
+
+\bibitem{juvin2026benders}
+C.~Juvin, C.~Artigues, P.~Lopez, R.~Brux, Logic-based {Benders} method for
+  multi-skill resource-constrained project scheduling with allocation and skill
+  flexibility, European Journal of Operational Research 335~(3) (2026)
+  735--748.
+\newblock \href {https://doi.org/10.1016/j.ejor.2026.05.005}
+  {\path{doi:10.1016/j.ejor.2026.05.005}}.
+
+\bibitem{bermeo2026sat}
+W.~Bermeo, J.~Coll, M.~Villaret, The multi-skill project scheduling problem: To
+  {SAT}, or to {PB}, that is the question, in: Artificial Intelligence Research
+  and Development (CCIA 2026), Vol. 431 of Frontiers in Artificial Intelligence
+  and Applications, 2026.
+\newblock \href {https://doi.org/10.3233/FAIA261015}
+  {\path{doi:10.3233/FAIA261015}}.
+
+\bibitem{vanhoucke2026sat}
+M.~Vanhoucke, J.~Coelho, New solutions for the multi-skilled
+  resource-constrained project scheduling problem with a satisfiability solver,
+  Computers \& Operations Research 196 (2026) 107658.
+\newblock \href {https://doi.org/10.1016/j.cor.2026.107658}
+  {\path{doi:10.1016/j.cor.2026.107658}}.
+
+\bibitem{snauwaert2022formulations}
+J.~Snauwaert, M.~Vanhoucke, Mathematical formulations for project scheduling
+  problems with categorical and hierarchical skills, Computers \& Industrial
+  Engineering 169 (2022) 108147.
+\newblock \href {https://doi.org/10.1016/j.cie.2022.108147}
+  {\path{doi:10.1016/j.cie.2022.108147}}.
+
+\bibitem{pritsker1969}
+A.~A.~B. Pritsker, L.~J. Watters, P.~M. Wolfe, Multiproject scheduling with
+  limited resources: A zero-one programming approach, Management Science 16~(1)
+  (1969) 93--108.
+\newblock \href {https://doi.org/10.1287/mnsc.16.1.93}
+  {\path{doi:10.1287/mnsc.16.1.93}}.
+
+\bibitem{correia2012flexible}
+I.~Correia, L.~L. Louren{\c{c}}o, F.~Saldanha-da Gama, Project scheduling with
+  flexible resources: Formulation and inequalities, OR Spectrum 34~(3) (2012)
+  635--663.
+\newblock \href {https://doi.org/10.1007/s00291-010-0233-0}
+  {\path{doi:10.1007/s00291-010-0233-0}}.
+
+\bibitem{neron2002lower}
+E.~N{\'e}ron, Lower bounds for the multi-skill project scheduling problem, in:
+  Proceedings of the Eighth International Workshop on Project Management and
+  Scheduling, 2002, pp. 274--277.
+
+\bibitem{airbusdo}
+{Airbus}, {discrete-optimization}: A python library to define and solve
+  discrete optimization problems,
+  \url{https://github.com/airbus/discrete-optimization} (2026).
+
+\bibitem{almeida2019frameworks}
+B.~F. Almeida, I.~Correia, F.~Saldanha-da Gama, Modeling frameworks for the
+  multi-skill resource-constrained project scheduling problem: A theoretical
+  and empirical comparison, International Transactions in Operational Research
+  26~(3) (2019) 946--967.
+\newblock \href {https://doi.org/10.1111/itor.12568}
+  {\path{doi:10.1111/itor.12568}}.
+
+\bibitem{pellerin2020survey}
+R.~Pellerin, N.~Perrier, F.~Berthaut, A survey of hybrid metaheuristics for the
+  resource-constrained project scheduling problem, European Journal of
+  Operational Research 280~(2) (2020) 395--416.
+\newblock \href {https://doi.org/10.1016/j.ejor.2019.01.063}
+  {\path{doi:10.1016/j.ejor.2019.01.063}}.
+
+\bibitem{hartmann2022survey}
+S.~Hartmann, D.~Briskorn, An updated survey of variants and extensions of the
+  resource-constrained project scheduling problem, European Journal of
+  Operational Research 297~(1) (2022) 1--14.
+\newblock \href {https://doi.org/10.1016/j.ejor.2021.05.004}
+  {\path{doi:10.1016/j.ejor.2021.05.004}}.
+
+\bibitem{shaw1998lns}
+P.~Shaw, Using constraint programming and local search methods to solve vehicle
+  routing problems, in: Principles and Practice of Constraint Programming (CP),
+  1998, pp. 417--431.
+\newblock \href {https://doi.org/10.1007/3-540-49481-2_30}
+  {\path{doi:10.1007/3-540-49481-2_30}}.
+
+\bibitem{ropke2006alns}
+S.~Ropke, D.~Pisinger, An adaptive large neighborhood search heuristic for the
+  pickup and delivery problem with time windows, Transportation Science 40~(4)
+  (2006) 455--472.
+\newblock \href {https://doi.org/10.1287/trsc.1050.0135}
+  {\path{doi:10.1287/trsc.1050.0135}}.
+
+\bibitem{falkner2022lns}
+J.~K. Falkner, D.~Thyssens, L.~Schmidt-Thieme, Large neighborhood search based
+  on neural construction heuristics, arXiv preprint arXiv:2205.00772 (2022).
+\newblock \href {https://doi.org/10.48550/arXiv.2205.00772}
+  {\path{doi:10.48550/arXiv.2205.00772}}.
+
+\bibitem{hottung2022neural}
+A.~Hottung, K.~Tierney, Neural large neighborhood search for routing problems,
+  Artificial Intelligence 313 (2022) 103786.
+\newblock \href {https://doi.org/10.1016/j.artint.2022.103786}
+  {\path{doi:10.1016/j.artint.2022.103786}}.
+
+\bibitem{hottung2025destroy}
+A.~Hottung, P.~Wong-Chung, K.~Tierney, Learning destroy operators for vehicle
+  routing problems with deep neural networks, in: TRISTAN XII, 2025.
+
+\bibitem{johnn2024grlos}
+S.~N. Johnn, V.-A. Darvariu, J.~Handl, J.~Kalcsics, A graph reinforcement
+  learning framework for neural adaptive large neighbourhood search, Computers
+  \& Operations Research 172 (2024) 106791.
+\newblock \href {https://doi.org/10.1016/j.cor.2024.106791}
+  {\path{doi:10.1016/j.cor.2024.106791}}.
+
+\bibitem{liu2025fjsp}
+X.~Liu, X.~Chen, V.~Chau, J.~Musia{\l}, J.~B{\l}a{\.z}ewicz, Flexible job shop
+  scheduling problem using graph neural networks and reinforcement learning,
+  Computers \& Operations Research (2025) 107139\href
+  {https://doi.org/10.1016/j.cor.2025.107139}
+  {\path{doi:10.1016/j.cor.2025.107139}}.
+
+\bibitem{zhang2025graph}
+Q.~Zhang, W.~Shao, Z.~Shao, D.~Pi, Graph-based reinforced multi-objective
+  optimization for distributed heterogeneous flexible job shop scheduling
+  problem under nonidentical time-of-use electricity tariffs, Expert Systems
+  with Applications 290 (2025) 128428.
+\newblock \href {https://doi.org/10.1016/j.eswa.2025.128428}
+  {\path{doi:10.1016/j.eswa.2025.128428}}.
+
+\bibitem{baptiste2001constraint}
+P.~Baptiste, C.~Le~Pape, W.~Nuijten, Constraint-Based Scheduling: Applying
+  Constraint Programming to Scheduling Problems, Kluwer Academic Publishers,
+  2001.
+
+\bibitem{schutt2013cumulative}
+A.~Schutt, T.~Feydy, P.~J. Stuckey, M.~G. Wallace, Why cumulative decomposition
+  is not as bad as it sounds, in: Principles and Practice of Constraint
+  Programming (CP), Vol. 5732 of Lecture Notes in Computer Science, 2009, pp.
+  746--761.
+\newblock \href {https://doi.org/10.1007/978-3-642-04244-7_58}
+  {\path{doi:10.1007/978-3-642-04244-7_58}}.
+
+\bibitem{ortools}
+L.~Perron, V.~Furnon, {OR-Tools}, Google,
+  \url{https://developers.google.com/optimization/} (2024).
+
+\bibitem{highs2018}
+Q.~Huangfu, J.~A.~J. Hall, Parallelizing the dual revised simplex method,
+  Mathematical Programming Computation 10~(1) (2018) 119--142.
+\newblock \href {https://doi.org/10.1007/s12532-017-0130-5}
+  {\path{doi:10.1007/s12532-017-0130-5}}.
+
+\end{thebibliography}

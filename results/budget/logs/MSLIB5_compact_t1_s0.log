@@ -1,0 +1,25 @@
+待处理 19 个算例（BKS 表 32499 条）→ C:\Users\刘振鑫\Desktop\QAQ\msrcpsp-lalns\results\budget\MSLIB5_compact_t1_s0.jsonl
+                MSLIB_Set5_1 n= 55 r= 48   OPT mk=439   0.07s bks 439 (+0.00%)
+               MSLIB_Set5_10 n= 55 r= 40   OPT mk=439   0.14s bks 439 (+0.00%)
+               MSLIB_Set5_11 n= 55 r= 45   OPT mk=439   0.08s bks 439 (+0.00%)
+               MSLIB_Set5_12 n= 63 r= 30   OPT mk=378   0.12s bks 378 (+0.00%)
+               MSLIB_Set5_13 n= 63 r= 35   OPT mk=378   0.18s bks 378 (+0.00%)
+               MSLIB_Set5_14 n= 63 r= 40   OPT mk=378   0.13s bks 378 (+0.00%)
+               MSLIB_Set5_15 n= 63 r= 45   OPT mk=378   0.10s bks 378 (+0.00%)
+               MSLIB_Set5_16 n= 95 r= 30   OPT mk=515   0.38s bks 515 (+0.00%)
+               MSLIB_Set5_17 n= 95 r= 35   OPT mk=515   0.61s bks 515 (+0.00%)
+               MSLIB_Set5_18 n= 95 r= 40   OPT mk=515   0.44s bks 515 (+0.00%)
+               MSLIB_Set5_19 n= 95 r= 45   OPT mk=515   0.37s bks 515 (+0.00%)
+                MSLIB_Set5_2 n= 63 r= 48   OPT mk=378   0.07s bks 378 (+0.00%)
+                MSLIB_Set5_3 n= 95 r= 48   OPT mk=515   0.08s bks 515 (+0.00%)
+                MSLIB_Set5_4 n= 19 r= 25   OPT mk=29   0.09s bks 29 (+0.00%)
+                MSLIB_Set5_5 n= 20 r= 25   OPT mk=26   0.10s bks 26 (+0.00%)
+                MSLIB_Set5_6 n= 13 r= 25   OPT mk=15   0.05s bks 15 (+0.00%)
+                MSLIB_Set5_7 n= 36 r= 73   OPT mk=254   0.99s bks 272 (-6.62%)
+                MSLIB_Set5_8 n= 55 r= 30   OPT mk=439   0.16s bks 439 (+0.00%)
+                MSLIB_Set5_9 n= 55 r= 35   OPT mk=439   0.14s bks 439 (+0.00%)
+
+完成 19 个，用时 0.1 分钟
+证明最优 19（其中下界闭合 0）  校验失败 0  无可行解 0
+相对 BKS：更优 1  持平 18  更差 0
+已写入 C:\Users\刘振鑫\Desktop\QAQ\msrcpsp-lalns\results\budget\MSLIB5_compact_t1_s0.jsonl

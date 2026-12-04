@@ -1,0 +1,48 @@
+待处理 38 个算例（BKS 表 32499 条）→ C:\Users\刘振鑫\Desktop\QAQ\msrcpsp-lalns\results\budget\MSLIB2_base_t60_s1.jsonl
+              MSLIB_Set2_100 n= 32 r= 35   OPT mk=17   0.61s bks 17 (+0.00%)
+             MSLIB_Set2_1203 n= 32 r=  6   OPT mk=102   1.04s bks 102 (+0.00%)
+              MSLIB_Set2_128 n= 32 r= 32   OPT mk=20   0.17s bks 20 (+0.00%)
+             MSLIB_Set2_1396 n= 32 r= 42   OPT mk=88   0.29s bks 88 (+0.00%)
+
+=== re-run ===
+
+寰呭鐞?34 涓畻渚嬶紙BKS 琛?32499 鏉★級鈫?results\budget\MSLIB2_base_t60_s1.jsonl
+             MSLIB_Set2_1532 n= 32 r= 22   OPT mk=92   6.38s bks 92 (+0.00%)
+             MSLIB_Set2_1720 n= 32 r= 87   OPT mk=102   1.75s bks 102 (+0.00%)
+             MSLIB_Set2_1839 n= 32 r= 14   OPT mk=113   0.05s bks 113 (+0.00%)
+             MSLIB_Set2_1957 n= 32 r= 15   OPT mk=103   0.24s bks 103 (+0.00%)
+             MSLIB_Set2_2111 n= 32 r= 21   OPT mk=120   0.28s bks 120 (+0.00%)
+             MSLIB_Set2_2329 n= 32 r=110   OPT mk=132   1.29s bks 132 (+0.00%)
+             MSLIB_Set2_2437 n= 32 r= 15   OPT mk=170   0.09s bks 170 (+0.00%)
+             MSLIB_Set2_2557 n= 32 r= 16   OPT mk=139   0.15s bks 139 (+0.00%)
+             MSLIB_Set2_2706 n= 32 r= 16   LB! mk=138  60.02s bks 138 (+0.00%)
+             MSLIB_Set2_2908 n= 32 r= 99   OPT mk=134   0.78s bks 134 (+0.00%)
+              MSLIB_Set2_306 n= 32 r= 17 FEASI mk=91  60.03s bks 77 (+18.18%)
+             MSLIB_Set2_3336 n= 62 r= 67 FEASI mk=41  60.05s bks 36 (+13.89%)
+             MSLIB_Set2_3599 n= 62 r=549   OPT mk=39  12.07s bks 39 (+0.00%)
+              MSLIB_Set2_372 n= 32 r= 75   OPT mk=25  30.37s bks 25 (+0.00%)
+             MSLIB_Set2_3991 n= 62 r= 99   OPT mk=98   7.50s bks 98 (+0.00%)
+             MSLIB_Set2_4236 n= 62 r= 27   OPT mk=153   0.32s bks 153 (+0.00%)
+              MSLIB_Set2_445 n= 32 r=171   OPT mk=18   3.09s bks 18 (+0.00%)
+              MSLIB_Set2_476 n= 32 r= 43 FEASI mk=66  60.03s bks 65 (+1.54%)
+              MSLIB_Set2_493 n= 32 r= 65 FEASI mk=35  60.04s bks 34 (+2.94%)
+             MSLIB_Set2_5134 n= 62 r= 49   OPT mk=270   2.32s bks 270 (+0.00%)
+             MSLIB_Set2_5410 n= 62 r= 14   OPT mk=288   0.13s bks 288 (+0.00%)
+             MSLIB_Set2_5583 n= 62 r= 30   OPT mk=278   0.49s bks 278 (+0.00%)
+             MSLIB_Set2_5871 n= 62 r= 63   OPT mk=291   1.05s bks 291 (+0.00%)
+              MSLIB_Set2_606 n= 32 r=  8   OPT mk=49   5.09s bks 49 (+0.00%)
+             MSLIB_Set2_6257 n= 92 r=235   OPT mk=71   4.84s bks 71 (+0.00%)
+              MSLIB_Set2_664 n= 32 r= 16   OPT mk=53   0.11s bks 53 (+0.00%)
+              MSLIB_Set2_692 n= 32 r= 15   OPT mk=51   0.10s bks 51 (+0.00%)
+             MSLIB_Set2_7260 n= 92 r= 78   OPT mk=247   0.46s bks 247 (+0.00%)
+             MSLIB_Set2_7532 n= 92 r= 66   OPT mk=255  26.59s bks 255 (+0.00%)
+             MSLIB_Set2_7808 n= 92 r= 16   OPT mk=360   0.37s bks 360 (+0.00%)
+             MSLIB_Set2_8018 n= 92 r=116   OPT mk=322   3.15s bks 322 (+0.00%)
+             MSLIB_Set2_8405 n= 92 r= 10   OPT mk=438   0.32s bks 438 (+0.00%)
+             MSLIB_Set2_8618 n= 92 r=110   OPT mk=459   2.42s bks 459 (+0.00%)
+             MSLIB_Set2_8932 n= 92 r=403   OPT mk=447  15.70s bks 447 (+0.00%)
+
+瀹屾垚 34 涓紝鐢ㄦ椂 7.3 鍒嗛挓
+璇佹槑鏈€浼?30锛堝叾涓笅鐣岄棴鍚?30锛? 鏍￠獙澶辫触 0  鏃犲彲琛岃В 0
+鐩稿 BKS锛氭洿浼?0  鎸佸钩 30  鏇村樊 4
+宸插啓鍏?results\budget\MSLIB2_base_t60_s1.jsonl

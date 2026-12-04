@@ -1,0 +1,29 @@
+{
+  "title": "Exact Skill-Group Aggregation for the Multi-Skill Resource-Constrained Project Scheduling Problem",
+  "description": "<p>Reference implementation and reproducibility package for the manuscript <em>Exact Skill-Group Aggregation for the Multi-Skill Resource-Constrained Project Scheduling Problem: A Compact CP-SAT Model and a Systematic Certification Study on the MSLIB Benchmark</em>.</p><p>The archive contains the two CP-SAT formulations (resource-indexed and skill-group aggregated), the greedy interval-colouring reconstruction and the independent schedule checker, the MSLIB scanning driver, the time-indexed MILP control, the independent HiGHS certificate audit, the BKS/lower-bound audit, the iMOPSE external-validity experiment, and the scripts that regenerate every table and figure from the raw JSONL logs.</p><p>A DOI is minted by Zenodo when the first GitHub release is published; it is intentionally not hard-coded here.</p>",
+  "creators": [
+    {
+      "name": "Liu, Zhenxin",
+      "affiliation": "Beijing Jiaotong University, Beijing, China",
+      "orcid": "0009-0005-0773-647X"
+    }
+  ],
+  "keywords": [
+    "multi-skill resource-constrained project scheduling",
+    "MS-RCPSP",
+    "constraint programming",
+    "CP-SAT",
+    "exact resource aggregation",
+    "benchmark certification",
+    "MSLIB",
+    "iMOPSE"
+  ],
+  "license": "mit",
+  "upload_type": "publication",
+  "publication_type": "article",
+  "publication_date": "2026-12-05",
+  "version": "1.0.0",
+  "language": "eng",
+  "access_right": "open",
+  "related_identifiers": []
+}

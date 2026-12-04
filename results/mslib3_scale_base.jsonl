@@ -1,0 +1,9 @@
+{"inst": "MSLIB_Set3_11842", "n": 32, "r": 307, "s": 4, "ng": 4, "model": "base", "status": "OPTIMAL", "mk": 153, "bound": 153.0, "sec": 2.166, "bks": 153, "lb": 153, "lb_closed": true, "check": null, "vs_bks": 0.0}
+{"inst": "MSLIB_Set3_11844", "n": 32, "r": 302, "s": 4, "ng": 4, "model": "base", "status": "OPTIMAL", "mk": 116, "bound": 116.0, "sec": 2.148, "bks": 116, "lb": 116, "lb_closed": true, "check": null, "vs_bks": 0.0}
+{"inst": "MSLIB_Set3_11879", "n": 32, "r": 316, "s": 4, "ng": 4, "model": "base", "status": "OPTIMAL", "mk": 132, "bound": 132.0, "sec": 2.298, "bks": 132, "lb": 132, "lb_closed": true, "check": null, "vs_bks": 0.0}
+{"inst": "MSLIB_Set3_2374", "n": 32, "r": 303, "s": 4, "ng": 4, "model": "base", "status": "OPTIMAL", "mk": 17, "bound": 17.0, "sec": 3.892, "bks": 17, "lb": 17, "lb_closed": true, "check": null, "vs_bks": 0.0}
+{"inst": "MSLIB_Set3_4714", "n": 32, "r": 312, "s": 4, "ng": 4, "model": "base", "status": "OPTIMAL", "mk": 47, "bound": 47.0, "sec": 2.652, "bks": 47, "lb": 47, "lb_closed": true, "check": null, "vs_bks": 0.0}
+{"inst": "MSLIB_Set3_4716", "n": 32, "r": 312, "s": 4, "ng": 4, "model": "base", "status": "OPTIMAL", "mk": 57, "bound": 57.0, "sec": 2.96, "bks": 57, "lb": 57, "lb_closed": true, "check": null, "vs_bks": 0.0}
+{"inst": "MSLIB_Set3_7090", "n": 32, "r": 300, "s": 4, "ng": 4, "model": "base", "status": "OPTIMAL", "mk": 67, "bound": 67.0, "sec": 1.931, "bks": 67, "lb": 67, "lb_closed": true, "check": null, "vs_bks": 0.0}
+{"inst": "MSLIB_Set3_7126", "n": 32, "r": 306, "s": 4, "ng": 4, "model": "base", "status": "OPTIMAL", "mk": 72, "bound": 72.0, "sec": 2.055, "bks": 72, "lb": 72, "lb_closed": true, "check": null, "vs_bks": 0.0}
+{"inst": "MSLIB_Set3_7128", "n": 32, "r": 313, "s": 4, "ng": 4, "model": "base", "status": "OPTIMAL", "mk": 88, "bound": 88.0, "sec": 2.624, "bks": 88, "lb": 88, "lb_closed": true, "check": null, "vs_bks": 0.0}

@@ -13,11 +13,11 @@ authors:
     given-names: "Zhenxin"
     orcid: "https://orcid.org/0009-0005-0773-647X"
     affiliation: "Beijing Jiaotong University, Beijing, China"
-version: "1.0.1"
+version: "1.0.2"
 date-released: "2026-12-05"
 license: MIT
 repository-code: "https://github.com/jige0611/mslib-skill-group-aggregation"
-doi: "10.5281/zenodo.24838549"
+doi: "10.5281/zenodo.24838548"
 keywords:
   - multi-skill resource-constrained project scheduling
   - MS-RCPSP

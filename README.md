@@ -6,6 +6,8 @@ Reference implementation and reproducibility package for the manuscript
 > Project Scheduling Problem: A Compact CP-SAT Model and a Systematic Certification Study
 > on the MSLIB Benchmark*, submitted to *Computers & Industrial Engineering*.
 
+Code and results: <https://github.com/jige0611/mslib-skill-group-aggregation>.
+
 The repository contains the two CP-SAT formulations compared in the paper, the exact
 aggregation and its reconstruction/checking routines, the time-indexed MILP control, the
 independent certificate and best-known-solution audits, the iMOPSE external-validity

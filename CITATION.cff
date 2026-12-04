@@ -16,6 +16,7 @@ authors:
 version: "1.0.0"
 date-released: "2026-12-05"
 license: MIT
+repository-code: "https://github.com/jige0611/mslib-skill-group-aggregation"
 keywords:
   - multi-skill resource-constrained project scheduling
   - MS-RCPSP

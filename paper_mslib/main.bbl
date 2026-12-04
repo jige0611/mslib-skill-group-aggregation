@@ -35,8 +35,9 @@ M.~Laszczyk, P.~B. Myszkowski, Improved selection in evolutionary
 
 \bibitem{vermeire2025priority}
 G.~Vermeire, M.~Vanhoucke, A priority rule heuristic for the multi-skilled
-  resource-constrained project scheduling problem, Applied Soft Computing
-  (2025) 112776\href {https://doi.org/10.1016/j.asoc.2025.112776}
+  resource-constrained project scheduling problem, Applied Soft Computing 171
+  (2025) 112776.
+\newblock \href {https://doi.org/10.1016/j.asoc.2025.112776}
   {\path{doi:10.1016/j.asoc.2025.112776}}.
 
 \bibitem{snauwaert2023mslib}

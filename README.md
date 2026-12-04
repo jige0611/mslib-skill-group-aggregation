@@ -7,6 +7,7 @@ Reference implementation and reproducibility package for the manuscript
 > on the MSLIB Benchmark*, submitted to *Computers & Industrial Engineering*.
 
 Code and results: <https://github.com/jige0611/mslib-skill-group-aggregation>.
+Archived release (v1.0.1): <https://doi.org/10.5281/zenodo.24838549>.
 
 The repository contains the two CP-SAT formulations compared in the paper, the exact
 aggregation and its reconstruction/checking routines, the time-indexed MILP control, the
@@ -93,6 +94,6 @@ their original terms; please cite the corresponding data papers when using them.
 
 ## Citation and archive
 
-`CITATION.cff` and `.zenodo.json` contain the metadata for a GitHub/Zenodo release. A DOI
-is minted by Zenodo when the first release is published; it is deliberately not
-hard-coded here. Until the article is accepted, please cite the manuscript as submitted.
+`CITATION.cff` and `.zenodo.json` contain the metadata for the archived release. The code
+and results are archived at <https://doi.org/10.5281/zenodo.24838549> (v1.0.1). Until the
+article is accepted, please cite the manuscript as submitted.

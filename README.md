@@ -34,7 +34,9 @@ the [MSLIB release page](https://github.com/MarioVanhoucke/MSLIB-Multi-Skilled-R
 (see also the [UGent project-data page](https://www.projectmanagement.ugent.be/research/data))
 and place it under `data/mslib/v2_2/`; place [iMOPSE](http://imopse.ii.pwr.edu.pl/) `.def`
 files under `data/imopse/`. The scripts fail with a clear message if the data directory is
-missing.
+missing. The two best-known-solution tables `data/mslib/mslib_all_bks.csv` and
+`data/mslib/mslib4_bks.csv` **are** included, so the BKS audit and all gap tables can be
+regenerated without the instance files.
 
 ## Install
 
@@ -47,29 +49,35 @@ $env:PYTHONPATH = "src"
 
 ## Regenerate the paper artifacts
 
-The shipped JSONL files are enough to regenerate every table and figure; the long
-experiments do not need to be re-run.
+The shipped JSONL files are enough to regenerate the main tables, statistics and figures;
+the long experiments do not need to be re-run. Commands marked `[data]` need the MSLIB
+instance files described above:
 
 ```powershell
 python scripts/mslib_paper_tables.py --out paper_mslib/generated --dataset-stats
 python scripts/mslib_stats_tests.py
 python scripts/mslib_extra_analysis.py
-python scripts/mslib_industrial_case.py
-python scripts/mslib_model_sizes.py
-python scripts/mslib_cert_audit.py --n 50
-python scripts/mslib_bks_audit.py
+python scripts/mslib_budget_analysis.py
+python scripts/mslib_industrial_case.py      # [data] Figures 3-4, Table 16
+python scripts/mslib_model_sizes.py          # [data] formulation and model-size tables
+python scripts/mslib_cert_audit.py --n 50    # [data] HiGHS infeasibility audit at mk-1
+python scripts/mslib_bks_audit.py            # [data] BKS >= LB and gap distribution
 python scripts/mslib_external_imopse.py --summarize
 python scripts/mslib_threads.py --summarize
 python scripts/mslib_heuristic_cmp.py --summarize
 ```
 
+`--dataset-stats` uses the cached `generated/dataset_stats.json` when the MSLIB data are
+absent; without the cache it skips the dataset table instead of overwriting it.
+
 To rebuild the manuscript:
 
 ```powershell
 cd paper_mslib
-pdflatex main
-pdflatex main
+pdflatex main; bibtex main; pdflatex main; pdflatex main
 ```
+
+`main.bbl` is shipped, so `pdflatex main; pdflatex main` also works without BibTeX.
 
 To reproduce the raw runs, use the `--run`/`--shards` options documented at the top of
 each script. The same-budget heuristic experiment takes about 41 minutes on eight

@@ -1,4 +1,4 @@
-﻿﻿﻿﻿﻿﻿﻿﻿"""BKS 审计：BKS 是否 >= 公开下界，以及按认证状态的 gap 分布。
+"""BKS 审计：BKS 是否 >= 公开下界，以及按认证状态的 gap 分布。
 
 用法：
     python scripts/mslib_bks_audit.py

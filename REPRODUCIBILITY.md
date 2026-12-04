@@ -3,7 +3,7 @@
 This document is the companion to the manuscript *Exact Skill-Group Aggregation for the Multi-Skill Resource-Constrained Project Scheduling Problem*. It maps every table and figure in the paper to the command that produces it, and records the environment, data, protocol and verification anchors.
 
 Public repository: <https://github.com/jige0611/mslib-skill-group-aggregation>.
-Archived release (v1.0.2): <https://doi.org/10.5281/zenodo.24838548>.
+Archived release (v1.0.2): <https://doi.org/10.5281/zenodo.24840524>.
 
 The package is designed for **CPU-only, wall-clock-budgeted** reproduction. No GPU and no commercial solver are required.
 
